@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-30T03:26:37.199Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "A mixed-integer linear programming-based structural surrogate model for simulation-based traffic signal coordination",
+      "authors": [
+        "Zhixian Tang",
+        "Jiarong Yao",
+        "Weihua Gu",
+        "Edward Chung"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006595?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.4423386760783063
+    },
+    {
+      "title": "The city, according to AI: A risky rush towards a new urbanism interpreted by artificial intelligence",
+      "authors": [
+        "Alessandro Aurigi",
+        "Federico Cugurullo"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011169?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.35148374323935316
+    }
+  ]
+}

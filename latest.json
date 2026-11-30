@@ -1,71 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:03:30.024Z",
+  "generatedAt": "2026-11-30T03:26:37.199Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "GeoPredict-ML: An open data-driven framework for high-resolution urban function prediction",
+      "title": "A mixed-integer linear programming-based structural surrogate model for simulation-based traffic signal coordination",
       "authors": [
-        "Ahmet Gül",
-        "Mehmet Fatih Döker",
-        "Cem Kırlangıçoğlu"
-      ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010383?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.3960959671899551
-    },
-    {
-      "title": "Biodiversity-climate-society-nexus approach for urban mobility planning – A participatory policy implementation simulation in the City of Lahti, Finland",
-      "authors": [
-        "Juulia Lehtinen",
-        "Janina Käyhkö"
-      ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126009996?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.38903347656116916
-    },
-    {
-      "title": "Affordable housing as urban resilience infrastructure: A global scoping review of health, climate co-benefits, trade-offs, and evidence gaps",
-      "authors": [
-        "Shaquille Christmas",
-        "Guilherme Stefano Goulardins",
-        "Ana Luiza Favarão Leão",
-        "Milena Franco Silva",
-        "Yi Wang",
-        "Alexandre de Paula da Silva",
-        "Alice Igisaro",
-        "Eliana Hockman",
-        "Paulo Nascimento Neto",
-        "Alex Florindo",
-        "Rodrigo S. Reis"
-      ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010875?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.35319958507108196
-    },
-    {
-      "title": "Editorial: Foundation models and large language models in urban mobility",
-      "authors": [
-        "Xiaolei Ma",
-        "Zhenliang Ma",
-        "Hao Frank Yang",
-        "Jiwon Kim"
+        "Zhixian Tang",
+        "Jiarong Yao",
+        "Weihua Gu",
+        "Edward Chung"
       ],
       "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006790?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006595?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "score": 0.37073357355458
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.4423386760783063
+    },
+    {
+      "title": "The city, according to AI: A risky rush towards a new urbanism interpreted by artificial intelligence",
+      "authors": [
+        "Alessandro Aurigi",
+        "Federico Cugurullo"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011169?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.35148374323935316
     }
   ]
 }
