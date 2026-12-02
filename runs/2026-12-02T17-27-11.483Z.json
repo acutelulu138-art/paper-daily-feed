@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-02T17:27:11.483Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Event-triggered perimeter control under cyber risk in urban road networks",
+      "authors": [
+        "Yian Li",
+        "Zicheng Su",
+        "Wanjing Ma"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426004659?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.5465154721813996
+    },
+    {
+      "title": "The geography of volume and time: Estimating spatio-temporal traffic profiles via spatial machine learning",
+      "authors": [
+        "Qian Wang"
+      ],
+      "journal": "JTG",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0966692326003698?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.4588270668393107
+    },
+    {
+      "title": "Does the “Transit Metropolis” Pilot Program promote urban renewal in China? Evidence from a difference-in-differences and double/debiased machine learning framework",
+      "authors": [
+        "Junwei Wang",
+        "Guoli Ou",
+        "Yangchun Xiong",
+        "Jiangye He",
+        "Junda Huang"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005252?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.37615854550129985
+    },
+    {
+      "title": "Impact of high-speed rail upgrades on changes in urban spatial connections and vertical population mobility outcomes",
+      "authors": [
+        "Guoqiang Feng",
+        "Zhihao Chen",
+        "Jiaqi Shi",
+        "Kuiyuan Sun",
+        "Xinran Zhang"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005367?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3649504124031808
+    },
+    {
+      "title": "Rethinking road-network spatial dependencies for cross-city crash-risk prediction",
+      "authors": [
+        "Junjie Hu",
+        "Jun Bai",
+        "Cheng Hu",
+        "Dongsheng Gao",
+        "Jaeyoung Jay Lee",
+        "Ruimin Li"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006789?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.45731188960146263
+    },
+    {
+      "title": "Urban congestion patterns under high electric vehicle penetration: A case study of 10 U.S. cities",
+      "authors": [
+        "Xiaohan Xu",
+        "Wei Ma",
+        "Zhiheng Shi",
+        "Xiaotong Xu",
+        "Bin He",
+        "Kairui Feng"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010279?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.4318936782964251
+    },
+    {
+      "title": "Urban sensing meets multimodal LLMs: A systematic review and framework for human-centric urban intelligence",
+      "authors": [
+        "Haoxiang Zhao",
+        "Tianming Liu",
+        "Yuan Lai"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010802?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.4042632697037315
+    },
+    {
+      "title": "Planning Population-Responsive UAV sensing capacity for urban transport Management: Coverage, Cost, and spatial allocation trade-offs",
+      "authors": [
+        "Yao Wu",
+        "Zhuowei Zhang",
+        "Manman Zhu"
+      ],
+      "journal": "TBS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002231?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.39031793994252123
+    },
+    {
+      "title": "CoLSZ: coordinated lane–speed–zone control with heterogeneous lane changing on freeways",
+      "authors": [
+        "Tingting Ren",
+        "Yangsheng Jiang",
+        "Zhihong Yao"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006418?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.381577237215854
+    },
+    {
+      "title": "How to balance the crowdedness and spillover of online multi-modal evacuation under outburst passenger flow: A bi-dimensional resilience assessment framework",
+      "authors": [
+        "Shuguang Zhan",
+        "Enze Liu",
+        "Dian Wang",
+        "S.C. Wong"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005288?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3762891096721326
+    }
+  ]
+}
