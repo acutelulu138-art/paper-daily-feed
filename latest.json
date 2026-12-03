@@ -1,156 +1,124 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T17:27:11.483Z",
+  "generatedAt": "2026-12-03T21:33:32.771Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Event-triggered perimeter control under cyber risk in urban road networks",
+      "title": "Deep Koopman modeling and perimeter control of multi-region urban traffic time-varying dynamics",
       "authors": [
-        "Yian Li",
-        "Zicheng Su",
-        "Wanjing Ma"
-      ],
-      "journal": "TR_A",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426004659?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.5465154721813996
-    },
-    {
-      "title": "The geography of volume and time: Estimating spatio-temporal traffic profiles via spatial machine learning",
-      "authors": [
-        "Qian Wang"
-      ],
-      "journal": "JTG",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0966692326003698?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-01-01T00:00:00.000Z",
-      "score": 0.4588270668393107
-    },
-    {
-      "title": "Does the “Transit Metropolis” Pilot Program promote urban renewal in China? Evidence from a difference-in-differences and double/debiased machine learning framework",
-      "authors": [
-        "Junwei Wang",
-        "Guoli Ou",
-        "Yangchun Xiong",
-        "Jiangye He",
-        "Junda Huang"
-      ],
-      "journal": "TR_A",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005252?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.37615854550129985
-    },
-    {
-      "title": "Impact of high-speed rail upgrades on changes in urban spatial connections and vertical population mobility outcomes",
-      "authors": [
-        "Guoqiang Feng",
-        "Zhihao Chen",
-        "Jiaqi Shi",
-        "Kuiyuan Sun",
-        "Xinran Zhang"
-      ],
-      "journal": "TR_A",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005367?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.3649504124031808
-    },
-    {
-      "title": "Rethinking road-network spatial dependencies for cross-city crash-risk prediction",
-      "authors": [
-        "Junjie Hu",
-        "Jun Bai",
-        "Cheng Hu",
-        "Dongsheng Gao",
-        "Jaeyoung Jay Lee",
-        "Ruimin Li"
+        "Jinlong Yuan",
+        "Changjun Yu",
+        "Kok Lay Teo",
+        "Lei Wang",
+        "Tao Zhou"
       ],
       "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006789?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006820?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.45731188960146263
+      "score": 0.43690927743261626
     },
     {
-      "title": "Urban congestion patterns under high electric vehicle penetration: A case study of 10 U.S. cities",
+      "title": "Neighborhood effects on urban greening initiatives: Evidence of spatial spillovers",
       "authors": [
-        "Xiaohan Xu",
-        "Wei Ma",
-        "Zhiheng Shi",
-        "Xiaotong Xu",
-        "Bin He",
-        "Kairui Feng"
-      ],
-      "journal": "SCS",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010279?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.4318936782964251
-    },
-    {
-      "title": "Urban sensing meets multimodal LLMs: A systematic review and framework for human-centric urban intelligence",
-      "authors": [
-        "Haoxiang Zhao",
-        "Tianming Liu",
-        "Yuan Lai"
+        "Ryun Jung Lee",
+        "Christopher G. Reddick",
+        "Roger Enriquez",
+        "Samuel Rueda"
       ],
       "journal": "Cities",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010802?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010218?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.4042632697037315
+      "score": 0.35789256898514266
     },
     {
-      "title": "Planning Population-Responsive UAV sensing capacity for urban transport Management: Coverage, Cost, and spatial allocation trade-offs",
+      "title": "Crowd safety at heritage-pilgrimage transport nodes: An urban governance gap in India's high-density corridors",
       "authors": [
-        "Yao Wu",
-        "Zhuowei Zhang",
-        "Manman Zhu"
+        "Mrudul Sonar",
+        "Brind Kumar"
       ],
-      "journal": "TBS",
+      "journal": "Cities",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002231?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010589?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.39031793994252123
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.3754728062489414
     },
     {
-      "title": "CoLSZ: coordinated lane–speed–zone control with heterogeneous lane changing on freeways",
+      "title": "Generation of Synthetic Datasets of Highway Driving Scenarios",
       "authors": [
-        "Tingting Ren",
-        "Yangsheng Jiang",
-        "Zhihong Yao"
+        "Marianna Cossu",
+        "Riccardo Berta",
+        "Luca Lazzaroni",
+        "Luca Forneris",
+        "Matteo Fresta",
+        "Alessandro Pighetti",
+        "Alessandro Pilla",
+        "Jean-Louis Sauvaget",
+        "Hind Touil",
+        "Laurent Durville",
+        "Thibault Griffon",
+        "Ghada Ben Nejma",
+        "Fouad Hadj Selem",
+        "Francesco Bellotti"
       ],
-      "journal": "TR_C",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006418?dgcid=rss_sd_all",
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3730710",
+      "url": "https://doi.org/10.1109/tits.2026.3730710",
       "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.381577237215854
+      "publishedAt": "2026-11-01T00:00:00.000Z",
+      "score": 0.3582433894862815
     },
     {
-      "title": "How to balance the crowdedness and spillover of online multi-modal evacuation under outburst passenger flow: A bi-dimensional resilience assessment framework",
+      "title": "What share of daily local car trips is potentially suitable for low-cost, short-range electric vehicles? A scenario-based screening framework integrating demographics, infrastructure, and trip purpose",
       "authors": [
-        "Shuguang Zhan",
-        "Enze Liu",
-        "Dian Wang",
-        "S.C. Wong"
+        "Zhao Wang",
+        "Chenxi Wang",
+        "Ye Liu",
+        "Wenlong Shang",
+        "Ondrej Havran",
+        "Dingsong Cui",
+        "Dongyao Jia",
+        "Chengcheng Xu",
+        "David Watling",
+        "Haibo Chen"
       ],
       "journal": "TR_A",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005288?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426004866?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.3762891096721326
+      "score": 0.35488544482716194
+    },
+    {
+      "title": "MARBLE: A Multi-Agent Rule-Based LLM Reasoning Engine for Accident Severity Prediction",
+      "authors": [
+        "Kaleem Ullah Qasim",
+        "Jiashu Zhang"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3715630",
+      "url": "https://doi.org/10.1109/tits.2026.3715630",
+      "abstract": "",
+      "publishedAt": "2026-11-01T00:00:00.000Z",
+      "score": 0.35282904532201115
+    },
+    {
+      "title": "Urban centers’ evolution and nonlinear impacts on commuting patterns in the U.S",
+      "authors": [
+        "Seyed Sajjad Abdollahpour",
+        "Ebrahim Azimi",
+        "Shima Hamidi"
+      ],
+      "journal": "TBS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002292?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.35191870730605135
     }
   ]
 }
