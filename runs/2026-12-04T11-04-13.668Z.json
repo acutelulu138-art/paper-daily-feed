@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-04T11:04:13.668Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Beyond the 15-min threshold: A demand-side evaluation of accessibility in high-density cities",
+      "authors": [
+        "Wenwen Huang",
+        "Wendy Y. Chen",
+        "Xun Li",
+        "Zhiyong Fox Hu",
+        "Chi Man Leong",
+        "Siu-Tai Tsim",
+        "Jian-Wen Qiu"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S026427512601139X?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.3973082214877583
+    },
+    {
+      "title": "WalkGeoAI: Open-source software for estimating street-level relative pedestrian activity using global geospatial data",
+      "authors": [
+        "Yitao Yang",
+        "Dongsheng He",
+        "Youlong Gu",
+        "He Haitao",
+        "Weiming Huang"
+      ],
+      "journal": "CEUS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0198971526001651?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.3627475739388185
+    }
+  ]
+}

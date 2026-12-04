@@ -1,124 +1,41 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T21:33:32.771Z",
+  "generatedAt": "2026-12-04T11:04:13.668Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Deep Koopman modeling and perimeter control of multi-region urban traffic time-varying dynamics",
+      "title": "Beyond the 15-min threshold: A demand-side evaluation of accessibility in high-density cities",
       "authors": [
-        "Jinlong Yuan",
-        "Changjun Yu",
-        "Kok Lay Teo",
-        "Lei Wang",
-        "Tao Zhou"
-      ],
-      "journal": "TR_C",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006820?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.43690927743261626
-    },
-    {
-      "title": "Neighborhood effects on urban greening initiatives: Evidence of spatial spillovers",
-      "authors": [
-        "Ryun Jung Lee",
-        "Christopher G. Reddick",
-        "Roger Enriquez",
-        "Samuel Rueda"
+        "Wenwen Huang",
+        "Wendy Y. Chen",
+        "Xun Li",
+        "Zhiyong Fox Hu",
+        "Chi Man Leong",
+        "Siu-Tai Tsim",
+        "Jian-Wen Qiu"
       ],
       "journal": "Cities",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010218?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S026427512601139X?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.35789256898514266
+      "score": 0.3973082214877583
     },
     {
-      "title": "Crowd safety at heritage-pilgrimage transport nodes: An urban governance gap in India's high-density corridors",
+      "title": "WalkGeoAI: Open-source software for estimating street-level relative pedestrian activity using global geospatial data",
       "authors": [
-        "Mrudul Sonar",
-        "Brind Kumar"
+        "Yitao Yang",
+        "Dongsheng He",
+        "Youlong Gu",
+        "He Haitao",
+        "Weiming Huang"
       ],
-      "journal": "Cities",
+      "journal": "CEUS",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010589?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.3754728062489414
-    },
-    {
-      "title": "Generation of Synthetic Datasets of Highway Driving Scenarios",
-      "authors": [
-        "Marianna Cossu",
-        "Riccardo Berta",
-        "Luca Lazzaroni",
-        "Luca Forneris",
-        "Matteo Fresta",
-        "Alessandro Pighetti",
-        "Alessandro Pilla",
-        "Jean-Louis Sauvaget",
-        "Hind Touil",
-        "Laurent Durville",
-        "Thibault Griffon",
-        "Ghada Ben Nejma",
-        "Fouad Hadj Selem",
-        "Francesco Bellotti"
-      ],
-      "journal": "IEEE T-ITS",
-      "doi": "10.1109/tits.2026.3730710",
-      "url": "https://doi.org/10.1109/tits.2026.3730710",
-      "abstract": "",
-      "publishedAt": "2026-11-01T00:00:00.000Z",
-      "score": 0.3582433894862815
-    },
-    {
-      "title": "What share of daily local car trips is potentially suitable for low-cost, short-range electric vehicles? A scenario-based screening framework integrating demographics, infrastructure, and trip purpose",
-      "authors": [
-        "Zhao Wang",
-        "Chenxi Wang",
-        "Ye Liu",
-        "Wenlong Shang",
-        "Ondrej Havran",
-        "Dingsong Cui",
-        "Dongyao Jia",
-        "Chengcheng Xu",
-        "David Watling",
-        "Haibo Chen"
-      ],
-      "journal": "TR_A",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426004866?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.35488544482716194
-    },
-    {
-      "title": "MARBLE: A Multi-Agent Rule-Based LLM Reasoning Engine for Accident Severity Prediction",
-      "authors": [
-        "Kaleem Ullah Qasim",
-        "Jiashu Zhang"
-      ],
-      "journal": "IEEE T-ITS",
-      "doi": "10.1109/tits.2026.3715630",
-      "url": "https://doi.org/10.1109/tits.2026.3715630",
-      "abstract": "",
-      "publishedAt": "2026-11-01T00:00:00.000Z",
-      "score": 0.35282904532201115
-    },
-    {
-      "title": "Urban centers’ evolution and nonlinear impacts on commuting patterns in the U.S",
-      "authors": [
-        "Seyed Sajjad Abdollahpour",
-        "Ebrahim Azimi",
-        "Shima Hamidi"
-      ],
-      "journal": "TBS",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002292?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0198971526001651?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.35191870730605135
+      "score": 0.3627475739388185
     }
   ]
 }
