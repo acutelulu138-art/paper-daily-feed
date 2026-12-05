@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-05T03:40:27.196Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "How are road safety plans and strategies being evaluated? A systematic review of the literature",
+      "authors": [
+        "Maria Eugenia Keller",
+        "Barry Watson",
+        "Mark King",
+        "Narelle Haworth"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005343?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.40420537861112016
+    },
+    {
+      "title": "Non-linear spatiotemporal impacts of high-speed railway on land prices",
+      "authors": [
+        "Pengyu Zhu",
+        "Zining Wang",
+        "Jia Kang",
+        "Yuqing Guo"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426004805?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3739492515331189
+    }
+  ]
+}

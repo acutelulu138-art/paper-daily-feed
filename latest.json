@@ -1,41 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T11:04:13.668Z",
+  "generatedAt": "2026-12-05T03:40:27.196Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Beyond the 15-min threshold: A demand-side evaluation of accessibility in high-density cities",
+      "title": "How are road safety plans and strategies being evaluated? A systematic review of the literature",
       "authors": [
-        "Wenwen Huang",
-        "Wendy Y. Chen",
-        "Xun Li",
-        "Zhiyong Fox Hu",
-        "Chi Man Leong",
-        "Siu-Tai Tsim",
-        "Jian-Wen Qiu"
+        "Maria Eugenia Keller",
+        "Barry Watson",
+        "Mark King",
+        "Narelle Haworth"
       ],
-      "journal": "Cities",
+      "journal": "TR_A",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S026427512601139X?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005343?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.3973082214877583
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.40420537861112016
     },
     {
-      "title": "WalkGeoAI: Open-source software for estimating street-level relative pedestrian activity using global geospatial data",
+      "title": "Non-linear spatiotemporal impacts of high-speed railway on land prices",
       "authors": [
-        "Yitao Yang",
-        "Dongsheng He",
-        "Youlong Gu",
-        "He Haitao",
-        "Weiming Huang"
+        "Pengyu Zhu",
+        "Zining Wang",
+        "Jia Kang",
+        "Yuqing Guo"
       ],
-      "journal": "CEUS",
+      "journal": "TR_A",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0198971526001651?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426004805?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.3627475739388185
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3739492515331189
     }
   ]
 }
