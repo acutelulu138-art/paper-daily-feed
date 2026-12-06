@@ -1,37 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T03:40:27.196Z",
+  "generatedAt": "2026-12-06T03:15:00.138Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "How are road safety plans and strategies being evaluated? A systematic review of the literature",
+      "title": "Parking management of shared autonomous vehicles through multiple policy levers: A simulation model of parking demand and implications for urban form",
       "authors": [
-        "Maria Eugenia Keller",
-        "Barry Watson",
-        "Mark King",
-        "Narelle Haworth"
+        "Yuqian Lin",
+        "Yang Xu",
+        "Kenan Zhang",
+        "Zhan Zhao",
+        "Wei Tu",
+        "Carlo Ratti"
       ],
-      "journal": "TR_A",
+      "journal": "CEUS",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005343?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0198971526001614?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.40420537861112016
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.37713198105943796
     },
     {
-      "title": "Non-linear spatiotemporal impacts of high-speed railway on land prices",
+      "title": "Quantifying inter-platform uncertainty in walking access to transit: Route-based and isochrone-based analysis of five routing services",
       "authors": [
-        "Pengyu Zhu",
-        "Zining Wang",
-        "Jia Kang",
-        "Yuqing Guo"
+        "Mohammed Almusidi"
       ],
-      "journal": "TR_A",
+      "journal": "CEUS",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426004805?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0198971526001705?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.3739492515331189
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.35061814706092903
     }
   ]
 }
