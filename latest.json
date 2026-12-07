@@ -1,36 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T03:15:00.138Z",
-  "status": "delivered",
-  "papers": [
-    {
-      "title": "Parking management of shared autonomous vehicles through multiple policy levers: A simulation model of parking demand and implications for urban form",
-      "authors": [
-        "Yuqian Lin",
-        "Yang Xu",
-        "Kenan Zhang",
-        "Zhan Zhao",
-        "Wei Tu",
-        "Carlo Ratti"
-      ],
-      "journal": "CEUS",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0198971526001614?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.37713198105943796
-    },
-    {
-      "title": "Quantifying inter-platform uncertainty in walking access to transit: Route-based and isochrone-based analysis of five routing services",
-      "authors": [
-        "Mohammed Almusidi"
-      ],
-      "journal": "CEUS",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0198971526001705?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.35061814706092903
-    }
-  ]
+  "generatedAt": "2026-12-07T03:28:07.335Z",
+  "status": "no_recommendations",
+  "papers": []
 }
