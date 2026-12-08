@@ -1,6 +1,168 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T03:28:07.335Z",
-  "status": "no_recommendations",
-  "papers": []
+  "generatedAt": "2026-12-08T07:42:59.149Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "CMDRNet: Coordinate Multi-Scale Dilated and Refinement Network for Real-Time Stereo Perception in Resource-Constrained Autonomous Driving",
+      "authors": [
+        "Bifa Liang",
+        "Yichao Wang",
+        "Yiming Zeng",
+        "Ziyang Hu",
+        "Haifeng Hu",
+        "Jianming Xu",
+        "Dihu Chen"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11735213",
+      "abstract": "Stereo matching is essential for autonomous driving perception, yet high-precision networks incur heavy computation that precludes real-time deployment on resource-limited hardware. Conversely, existing lightweight methods often suffer from severe qualitative degradation, specifically blurring depth boundaries and obscuring thin structures. To address these qualitative issues, we introduce CMDRNet, a lightweight stereo architecture built around three key modules: a Residual Coordinate-Attention Feature Extractor (RCAFE) that decouples horizontal and vertical contexts to capture long-range dependencies while explicitly preserving original structural signals; a Multi-Scale Dilated 3D Convolution Stack (MD3CS) that interleaves sparse dilated kernels to efficiently fuse global context and local detail without heavy memory transfers; and an End-to-End Lightweight Disparity Refinement Module (ELDRM) that applies direct residual correction to restore sharp edges with negligible overhead. Extensive experiments on KITTI benchmarks demonstrate that CMDRNet achieves a state-of-the-art precision-efficiency trade-off. By effectively mitigating boundary blurring and preserving fine details, it maintains high-quality disparity estimations comparable to state-of-the-art accuracy-oriented methods, while delivering highly competitive, real-time running speeds on resource-constrained platforms. These results validate our design’s ability to balance high accuracy with real-time performance for practical autonomous applications.",
+      "publishedAt": "2026-10-13T13:16:45.000Z",
+      "score": 0.49603428619149803
+    },
+    {
+      "title": "Fairness-Promoting Strategies for CAVs in Lane-Free Traffic",
+      "authors": [
+        "Kimia Chavoshi",
+        "Antonella Ferrara",
+        "Anastasios Kouvelas"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11797736",
+      "abstract": "This paper proposes a novel control framework for Connected and Automated Vehicles (CAVs) that promotes fair collaboration for collision-free movement in lane-free traffic. To manage the problem’s dimensionality, traffic is dynamically divided into Threatening Vehicle Clusters (TVCs) based on collision risk. A threat detection algorithm identifies CAVs at risk of collision, while a bi-level control strategy governs their movement within each TVC. At the lower level, a modified Karma game assigns priority values to CAVs based on their interaction history to promote fairness. At the upper level, Model Predictive Control (MPC) coordinates CAVs to enforce overall fairness and avoid collisions. The approach is validated through simulations of a group overpass scenario, with results demonstrating promising performance in terms of efficiency, safety, fairness, and computational cost.",
+      "publishedAt": "2026-11-16T05:03:18.000Z",
+      "score": 0.4780533637482578
+    },
+    {
+      "title": "Unveiling Patterns in Public Transportation: A Benchmarking Survey of Graph-Based Deep Learning Approaches",
+      "authors": [
+        "Marcos V. Ferreira",
+        "Matheus Souza",
+        "Tatiane N. Rios",
+        "Islame F. C. Fernandes",
+        "Jorge Nery",
+        "João Gama",
+        "Albert Bifet",
+        "Ricardo A. Rios"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11735215",
+      "abstract": "Efficient public transportation management is essential for large urban centers, improving mobility coverage, strengthening local economies, lowering travel costs, mitigating congestion, and reducing environmental impacts through lower greenhouse gas emissions. Achieving these benefits requires, first, a deep understanding of population and traffic patterns, and second, intelligent methods that capture the multiple spatial, temporal, and relational dependencies in transit systems. This work contributes a novel, sub-minute–resolution dataset that integrates complementary public-transportation sources and graph-based learning for real-world behavior modeling and prediction. The dataset spans daily activity from approximately 710,000 passengers in Salvador, Brazil, and detailed system data covering about 2,000 vehicles operating across nearly 400 lines and 3,000 stops and stations. Beyond enabling diverse modeling formulations on real urban mobility data, the dataset supports investigations into open problems in Intelligent Public Transportation Management and Artificial Intelligence. We further provide a thorough benchmark of almost 20 models across two learning tasks, classification and regression, designed to exploit spatial–temporal structure in passenger and operations data. For classification, CHEB achieved the best performance on node labels and PAN led on edge labels, underscoring the added difficulty of edge-label prediction. For regression, LEConv obtained the best results across all evaluation metrics. In our final experiment, we frame an operational task in public transportation, using classification to identify max load patterns that inform service planning and vehicle scheduling.",
+      "publishedAt": "2026-10-13T05:02:12.000Z",
+      "score": 0.46232973248269477
+    },
+    {
+      "title": "Accident-Prone Road Feature Screening With Spatial and Textual Interpretability",
+      "authors": [
+        "Sumit Mishra",
+        "Medhavi Mishra",
+        "Kuk Won Ko",
+        "Dongsoo Har"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11744684",
+      "abstract": "Vehicle accidents caused by road-environment design create persistent accident hotspots. Identifying roadway features associated with these hotspots is crucial for safe navigation systems and urban infrastructure planning. Visual inspection using class activation maps (CAM) is limited to spatial attribution and cannot express candidate features in natural language, while concept bottleneck models (CBMs) provide text-based interpretability but require expensive concept labels unavailable for accident-prone features in the wild. This work proposes VisText-Net, a dual-output framework that screens accident-prone road infrastructure from street-view imagery. It provides two complementary interpretations per image: spatial localization via CAM from a CNN branch, and candidate textual descriptors retrieved through a CLIP-aligned linear perceptron (LP) layer, without labeled concept datasets. Irrelevant dynamic elements (sky, vehicles) are masked to make both branches focus on static road features. A two-stage scheme first trains the classifier with cross-entropy loss, then regularizes LP weights toward CLIP text embeddings of nearest-neighbor concept names. VisText-Net attains 90.3% accuracy on NYC street-view imagery, which is 21.3 points above zero-shot CLIP and 34.3 above a 7B-parameter multimodal LLM. The CLIP-DenseNet configuration transfers to Austin, TX without retraining at 75.6% accuracy and 85.9% recall. Sensitivity analysis shows a 64.25% confidence drop when concept-weight representations are shifted toward non-hotspot distributions, and population-level weight analysis surfaces patterns consistent with established traffic-safety literature.",
+      "publishedAt": "2026-10-21T13:16:40.000Z",
+      "score": 0.3566386568903454
+    },
+    {
+      "title": "AMTSPN: An Anomaly-Aware Multi-Source Traffic State Perception Network for Accurate Traffic Flow Prediction",
+      "authors": [
+        "Yizhou Liu",
+        "Yunchang Cheng",
+        "Xinzheng Niu",
+        "Jiahui Zhu",
+        "Philippe Fournier-Viger"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11746172",
+      "abstract": "Traffic flow prediction is a critical challenge in urban governance. Most existing models focus on capturing the temporal and spatial dependencies of traffic flow to enhance prediction accuracy. However, temporal and spatial correlations alone are insufficient in complex urban environments, as cities are continually affected by various anomalous events, such as traffic accidents, rush hours, and holidays, that disrupt regular traffic flow patterns. Moreover, traffic flow variations differ significantly across regions, a factor often overlooked by existing approaches. To explicitly model urban anomalies, node heterogeneity, and comprehensive multi-source traffic state perception, this paper presents a novel Anomaly-aware Multi-source Traffic State Perception Network (AMTSPN). The model first employs a Traffic Situation Awareness Module to jointly extract features from traffic flow, occupancy, and speed, enabling comprehensive multi-source traffic state perception. A Graph Interaction Module further fuses flow and occupancy information to capture congestion-related representations of the road network. An Anomaly Extraction Module is then designed to reconstruct normal traffic patterns and isolate abnormal deviations, explicitly modeling non-recurrent disturbances. In addition, a Traffic Flow Trend Change Learning mechanism is incorporated within the attention layer to capture node-level variation dynamics through temporal differencing, where a Dynamic Mode Memory Matrix is embedded to adaptively match traffic variation patterns, enhancing heterogeneity modeling and improving prediction accuracy across different road segments. Experiments conducted on four real-world traffic datasets demonstrate that AMTSPN achieves state-of-the-art performance. An extensive ablation study further validates the effectiveness of the proposed modules.",
+      "publishedAt": "2026-10-22T05:09:48.000Z",
+      "score": 0.44962730181633204
+    },
+    {
+      "title": "A Depth-Guided Pre-Fusion Network for RGB-LiDAR Depth Completion in Autonomous Driving",
+      "authors": [
+        "Libo Sun",
+        "Yidong Yan",
+        "Yifan Li",
+        "Wenhu Qin"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11746181",
+      "abstract": "In intelligent transportation systems, reliable 3D object detection is critical for autonomous vehicle safety, but it is fundamentally limited by the inherent sparsity of LiDAR point clouds, especially in highly occluded traffic scenarios. While RGB-guided depth completion can recover dense geometry, existing methods typically fail to preserve object boundaries under severe occlusion, posing significant perception risks. To address this, we propose a Depth-Guided Pre-Fusion Network (DG-PFNet) engineered specifically for robust and real-time onboard environment perception. Beyond traditional module stacking, our approach integrates earlier cross-modal fusion mechanisms, leverages RGB semantic boundaries to prevent the loss of critical geometric information, and employs a multi-scale architecture tailored to enhance spatial reasoning in safety-critical occluded regions. This framework is further reinforced by a sector-based pseudo point cloud denoising strategy physically constrained by vehicle kinematics to directly filter out boundary artifacts. Extensive evaluations demonstrate that DG-PFNet meets realistic real-time onboard requirements, achieving highly competitive depth accuracy on the KITTI benchmark and a minimum degradation rate of 37.2% in highly occluded regions. Finally, by providing high-fidelity geometric priors, DG-PFNet improves downstream 3D detection mAP by 4.05%, proving its practical value in complex traffic environments.",
+      "publishedAt": "2026-10-22T13:15:53.000Z",
+      "score": 0.4134477250125406
+    },
+    {
+      "title": "FGSNet: A Semi-Supervised Flow Matching Framework for Joint Remote Sensing Image Generation and Segmentation",
+      "authors": [
+        "Nan Wang",
+        "Fukun Bi",
+        "Lining Gao",
+        "Jiaying Guo",
+        "Jianhong Han",
+        "Yewei Wu"
+      ],
+      "journal": "IEEE TGRS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11806862",
+      "abstract": "Semantic segmentation of high-resolution remote sensing images is essential for fine-grained land-cover understanding, but its reliance on dense pixel-level annotations makes large-scale model training expensive. Semi-supervised learning reduces this annotation burden by using unlabeled images, yet two issues remain insufficiently addressed: noisy pseudolabels caused by complex spatial structures, and class imbalance that becomes more severe when only limited labeled data are available. To address these issues, we propose FGSNet, a semi-supervised flow matching (FM) framework for joint image Generation and Segmentation. Unlike discriminative semi-supervised methods that only optimize mask prediction, FGSNet couples image reconstruction and semantic segmentation along a continuous probability transport path, providing additional structural priors for the segmentation process. Based on this image and mask generation capability, we introduce a structure-guided region reconstruction module (SRM), which combines structural priors and textual semantic cues to select unreliable regions, reconstruct refined pseudolabels, and restore semantically inconsistent image regions. We further design a class-balanced augmentation module (CAM) that expands minority-class samples by injecting controlled perturbations along the transport path, thereby alleviating long-tailed class distribution under semi-supervised settings. Extensive experiments on the Potsdam, Vaihingen, and iSAID datasets demonstrate the superiority of FGSNet, which outperforms several state-of-the-art methods and achieves mean intersection over union (mIoU) scores of 80.41%, 77.16%, and 63.17% under the 1/4 labeled setting, respectively. The code is publicly available at: https://github.com/nanwang0511/FGSNet",
+      "publishedAt": "2026-11-20T05:16:14.000Z",
+      "score": 0.41018755274039925
+    },
+    {
+      "title": "Estimating Fine-Grained Traffic Flow of Various Vehicle Types on Expressways With Sparse Sensor Coverage Using a Bi-TSENet Framework",
+      "authors": [
+        "Tongtong Shi",
+        "Meiting Tu",
+        "Ye Li",
+        "Xiyang Chu"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11746182",
+      "abstract": "Accurate traffic state estimation in areas with sparse sensor coverage remains a key challenge for large-scale expressway perception. However, existing research rarely considers fine-grained variations in traffic flow, spatial propagation effects, and the timeliness of predictions at sensor-free locations. To address these limitations, we propose Bi-TSENet, a Bi-layer Traffic State Estimation Network that integrates traffic flow theory with graph-based deep learning. The first layer predicts traffic states at sensor-equipped locations using a multi-graph spatial encoder with a multi-relation aggregation mechanism and a bidirectional temporal convolutional network (TCN), while the second layer estimates traffic states at sensor-free locations by incorporating traffic flow principles and infrastructure constraints. Specifically, the spatial encoder captures spatial dependencies by modeling adjacency, distance, and traffic flow pattern similarity, while the Bidirectional TCN processes sequences in both forward and backward directions to capture multi-scale temporal dependencies. Additionally, the framework introduces fine-grained vehicle classification and a traffic-dynamics-aware “scene unit,” whose boundaries reflect infrastructure-induced changes in traffic flow or speed regimes rather than purely geometric or sensor-based partitioning. By accounting for ramp diversion, tortuous paths, and tunnel speed limits, each scene unit provides the physical basis for travel-time allocation and fine-grained traffic flow estimation at sensor-free locations. Experiments using real-world expressway data, including Electronic Toll Collection (ETC) gantry records, show that Bi-TSENet accurately estimates travel times and traffic flow across the evaluated scene units and time periods, outperforming baseline methods. The proposed framework supports fine-grained traffic perception in expressways with sparse sensor coverage.",
+      "publishedAt": "2026-10-22T13:15:53.000Z",
+      "score": 0.40643792393076816
+    },
+    {
+      "title": "Pedestrian Path Planning in Dynamic Environments: An Optimized Dueling DQN With Coupled Pedestrian Preferences",
+      "authors": [
+        "Xue Yang",
+        "Chengen Wu",
+        "Yunbo Ran",
+        "Wenhao Zhou",
+        "Fayong Zhang",
+        "Luliang Tang"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11802917",
+      "abstract": "Dynamic environments and preferences are the critical factors of pedestrian navigation field. However, most models for pedestrian path recommendation cannot do both very well. In this paper, we present an optimized Dueling DQN model with coupled pedestrian preferences (denoted as PP-DQN) to obtain the optimal path for different travelling demands in the real road network environment with dynamic and irregular obstacles. First, the reward function of the PP-DQN is reshaped by coupling pedestrian preferences (e.g., roads convenience, roads walk score, and roads pollution exposure) under the real road network environment. Secondly, the training process of the PP-DQN is enhanced by introducing trajectory teaching experience and a self-adaptive training mechanism. We validate our method to cities of Wuhan, Shenzhen and Beijing by comparing with the existing typical model, i.e., DQN, Double DQN, Dueling DQN, PPO, and Dynamic A ${}^{\\ast }$ . The analyses under different dynamic obstacles in different road network environments demonstrate the performance in exploring path planning problems.",
+      "publishedAt": "2026-11-17T13:16:32.000Z",
+      "score": 0.3849864503744141
+    },
+    {
+      "title": "Seeing Complexity Like a Controller: A Task-Based, Airspace-Independent Air Traffic Complexity Model",
+      "authors": [
+        "Bruno Antulov-Fantulin",
+        "Biljana Juričić",
+        "Tomislav Radišić",
+        "Karolina Krajček Nikolić"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11783109",
+      "abstract": "The continuous growth in air traffic mandates the development of intelligent systems capable of mitigating operational complexity for air traffic controllers (ATCOs). A critical prerequisite for such systems is the ability to accurately predict scenarios that ATCOs perceive as complex. However, existing complexity models often struggle with generalizability, as they are tied to specific airspace geometries or require manual tuning. This paper presents a novel, data-driven framework that leverages machine learning to model air traffic complexity directly from the perspective of controller tasks. Using a comprehensive dataset from an empirical study involving 18 ATCOs, which evaluated over 120 traffic scenarios, our model achieved a predictive correlation (Pearson $r =0.867$ ) with controllers’ subjective complexity ratings on new, real-world airspace not used for training. This controller-centric, patent-protected approach enables both accurate replication of expert assessments and interpretability of the underlying complexity drivers. The framework thereby offers a dynamic and adaptable tool for real-time complexity prediction, supporting proactive traffic management strategies such as dynamic capacity balancing and adaptive sectorization. This research aims to develop and validate a framework that follows the ‘Learn Once, Apply Anywhere’ (LOAA) paradigm, with the potential to offer a scalable and transferable solution for enhancing the safety, resilience, and efficiency of future air transportation systems.",
+      "publishedAt": "2026-11-09T05:04:24.000Z",
+      "score": 0.37717690702055867
+    }
+  ]
 }
