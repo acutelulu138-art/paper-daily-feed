@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-09T06:45:32.614Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Understanding multi-scale clustering patterns of point events on transportation networks: a spatiotemporal network L-function",
+      "authors": [
+        "Zilong Zhao",
+        "Mei-Po Kwan",
+        "Zihan Kan"
+      ],
+      "journal": "JTG",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0966692326003765?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.4599593018443705
+    },
+    {
+      "title": "Human-Interactive Anomaly Detection Benchmark in Real-Transportation Scenarios",
+      "authors": [
+        "Yan Cai",
+        "Junyu Lu",
+        "Ruhao Liu",
+        "Shang Wang",
+        "Shicheng Zhang",
+        "Yuzhe Zhou",
+        "Yang Rao",
+        "Yi Xie",
+        "Huaidong Zhang",
+        "Xuemiao Xu"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11782636",
+      "abstract": "Ensuring safety in urban transportation requires robust anomaly detection, yet existing datasets often lack diverse, real-world operational data from public transit environments. This makes generalization hard across lighting, occlusion, crowd density, and vehicle interiors. To address this gap, we introduce the Traffic Anomaly Detection Dataset (TADD), a large-scale, multimodal dataset designed for safety-critical anomaly detection in urban transit settings. In total, TADD features 38 distinct anomaly categories. TADD includes RGB surveillance footage from bus platforms and RGBD sensor data from taxi cabins, covering 29 fine-grained anomaly categories across 212 video sequences and over 20,000 manually annotated frames. Additionally, the dataset contains 17 anomaly categories with unlabeled RGBD sensor data from bus cabins, 9 of which represent new categories not found in taxi cabins. The labeled footage spans 5.67 hours, while the unlabeled footage from bus cabins alone contributes 5.23 hours. By incorporating scene, pose, and occlusion variations, TADD provides a challenging testbed for evaluating anomaly detection models. We establish benchmark evaluations with state-of-the-art detection and classification frameworks, highlighting performance gaps in temporal reasoning, spatial context understanding, and multimodal fusion. These findings suggest that further improvements are needed to enhance model robustness in real-world transit applications. By offering a diverse and operationally realistic dataset, we hope TADD can contribute to the advancement of intelligent transportation safety monitoring. The benchmark will be made publicly available at https://github.com/Yanc3113/TADD",
+      "publishedAt": "2026-11-09T13:16:57.000Z",
+      "score": 0.37013183532334687
+    },
+    {
+      "title": "DiCoR: Decoupled Referent Disambiguation and Contour Recalibration for Efficient Referring Remote Sensing Image Segmentation",
+      "authors": [
+        "Ziyang Gao",
+        "Zhizhuo Jiang",
+        "Jingjing Chang",
+        "Yixin Yang",
+        "Yuwen Pan",
+        "Yong-Qiang Mao",
+        "Yu Liu",
+        "Hai-Bao Chen"
+      ],
+      "journal": "IEEE TGRS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11814046",
+      "abstract": "Referring remote sensing image segmentation (RRSIS) aims to delineate targets specified by natural language expressions in remote sensing imagery, providing a flexible paradigm for fine-grained scene interpretation. Existing RRSIS methods generally follow two paradigms: joint fusion segmentation (JFS) and decoupled prompt segmentation (DPS) based on foundation models. JFS supports efficient inference but often yields limited accuracy, since referent localization and mask delineation are optimized under a unified objective. DPS explicitly separates referent localization from mask generation through spatial prompts and powerful segmenters, but usually introduces substantial memory consumption and inference latency. To bridge this gap, we propose DiCoR, a decoupled referent disambiguation and contour recalibration framework for RRSIS. Built upon the efficient JFS pipeline, DiCoR introduces dedicated optimization mechanisms for two key challenges: identifying the correct referent among ambiguous candidates and recalibrating coarse mask predictions after initial localization. Specifically, a disambiguation-aware localization guidance (DLG) strategy reformulates referent grounding as candidate-level competition by ranking salient candidate regions with adaptive linguistic cues and injecting the resulting localization prior into fused features. In addition, a lightweight contour recalibration (LCR) module predicts residual corrections to coarse logits under localized contour supervision, thereby improving mask delineation with limited computational overhead. Extensive experiments on RefSegRS, RRSIS-D, and RISBench show that DiCoR achieves the highest mean intersection over union (mIoU) among the compared JFS methods on all three benchmarks. Efficiency comparisons on RISBench further show that DiCoR achieves $2.4\\times $ – $6.5\\times $ the inference throughput of the evaluated DPS methods, supporting a favorable accuracy–efficiency tradeoff. The code is available at https://github.com/zyGao1126/DiCoR",
+      "publishedAt": "2026-11-25T13:21:30.000Z",
+      "score": 0.3630300502327876
+    },
+    {
+      "title": "FAST-IDS: A Fast Two-Stage Intrusion Detection System With Hybrid Compression for Real-Time Threat Detection in Connected and Autonomous Vehicles",
+      "authors": [
+        "S. Devika",
+        "Vishnu Hari",
+        "Pratik Narang",
+        "Tejasvi Alladi",
+        "Vinay Chamola"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11782644",
+      "abstract": "In the realm of Intelligent Transportation Systems (ITS) and Connected and Autonomous Vehicles (CAVs), the ever-growing connectivity among vehicles, roadside infrastructure, and the Internet opens the door to a wide array of cybersecurity threats. Intrusion Detection Systems (IDSs) have thus been essential for ensuring safety and efficiency in ITS. While prior studies highlight the importance of detecting novel attacks, adopting multi-stage IDS architectures, and maintaining computational efficiency, only a few frameworks address all these aspects collectively, and many overlook deployment in resource-constrained environments. To address these gaps, we introduce a novel two-stage IDS optimized through hybrid model compression, integrating structural pruning and static quantization, achieving a $6.04\\times $ compression ratio while maintaining computational efficiency. Validated on the VeReMi Extension dataset, the lightweight model supports real-time deployment on RTX A6000, Colab CPU, and Jetson Nano, achieving per-vehicle attack detection within 0.195 seconds, achieving approximately 50.05% reduction in inference time. The first stage employs a coarse-grained Convolutional Neural Network (CNN) integrated with a Bidirectional Generative Adversarial Network (BiGAN) to distinguish between normal and anomalous vehicular data, achieving a recall rate of 92.79%. The second stage employs a fine-grained hybrid CNN–Long Short-Term Memory (CNN–LSTM) classifier, featuring a 2-layer CNN and a 1-layer LSTM, to discriminate among 19 known attack types with an accuracy rate of 97.822%. By leveraging reconstruction error metrics and combining supervised with unsupervised techniques, the proposed framework significantly enhances the detection of zero-day attacks. Experimental evaluations show that the proposed IDS surpasses existing methods, providing a robust, scalable cybersecurity solution for next-generation intelligent transportation.",
+      "publishedAt": "2026-11-09T05:04:25.000Z",
+      "score": 0.3557946190260282
+    },
+    {
+      "title": "From reasoning to motion: An agentic framework for higher-order pedestrian traffic dynamics",
+      "authors": [
+        "Shanwei Liu",
+        "Jiyao Wang",
+        "Yunbiao Wang",
+        "Jiangbo Yu"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X2600687X?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.43898331272238567
+    },
+    {
+      "title": "Identifying Non-Contiguous Fire Station Service Coverage in Cities Under Real-Time Traffic Conditions",
+      "authors": [
+        "Bing Wang",
+        "Xiao Lei",
+        "Dingli Liu",
+        "Liang Hu",
+        "Qiaohan Cheng"
+      ],
+      "journal": "Habitat International",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0197397526003437?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.4062698778334526
+    },
+    {
+      "title": "IEEE Transactions on Intelligent Transportation Systems Information for Authors",
+      "authors": [],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11829149",
+      "abstract": "null",
+      "publishedAt": "2026-12-04T13:17:20.000Z",
+      "score": 0.37256639358274674
+    },
+    {
+      "title": "Safe Quadratic-Enhanced MADRL for Robust and Efficient CAVs Ramp Merging in Mixed Traffic",
+      "authors": [
+        "Haigen Min",
+        "Yong Liu",
+        "Xia Wu",
+        "Sen Xia",
+        "Xiangmo Zhao",
+        "Guoqiang Mao"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11735289",
+      "abstract": "Ramp merging is a critical challenge for the safety of connected autonomous vehicles (CAVs), particularly due to the high incidence of traffic accidents in mixed-traffic environments. To address this, this paper introduces the Safe Quadratic-Enhanced Double Buffer Independent Twin Delayed Deep Deterministic Policy Gradient (SQD-ITD3) method, which aims to achieve robust and safe merging decisions for CAVs in such environments. First, we propose an efficient and scalable multi-agent deep reinforcement learning (MADRL) framework that incorporates parameter sharing, distributed learning, and invalid action masking strategies to address ramp merging problems in mixed traffic conditions. Second, quadratic neurons and an adaptive double buffers mechanism are integrated into the MADRL model to enhance feature representation and improve experience utilization efficiency. Furthermore, a safety strategy based on an extended two-dimensional car-following model is introduced to improve safety during the merging process. Finally, the effectiveness of the proposed method is validated through numerical simulations across traffic scenarios of varying difficulty levels. It is shown that the proposed method consistently outperforms several state-of-the-art benchmarks.",
+      "publishedAt": "2026-10-13T05:02:12.000Z",
+      "score": 0.3651463785371084
+    },
+    {
+      "title": "Images Assist You More: Cross-Modal Self-Supervised Learning for Autonomous Driving LiDAR Point Clouds",
+      "authors": [
+        "Yao Wu",
+        "Jianxiang Xie",
+        "Zhengyu Li",
+        "Yachao Zhang",
+        "Yanyun Qu"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11796564",
+      "abstract": "Self-supervised pre-training is a viable technique to unleash the scalability and generalization of the network. Compared to point clouds, RGB images have better strength in providing fine-grained semantic and long-distance information. Nevertheless, the representations learned by existing cross-modal self-supervised methods are still insufficient for 2D-3D interaction owing to the loss of plentiful contextual information. In this paper, we propose a framework of Cross-Modal Self-Supervised Learning for large-scale LiDAR point clouds, dubbed xMSSL, focusing on exploring the knowledge of images to facilitate 3D pre-training. Specifically, two self-supervised learning methods are proposed: Voxel-driven Cross-modal Contrastive Learning and Color-driven Intra-modal Contrastive Learning. The former establishes an alterable 2D-3D correspondence based on the variable density of the point cloud from near to far, transferring knowledge from the 2D pre-trained network to the 3D network. The latter enhances the semantic consistency between the point cloud and its fusion representation by exploiting pixel color to help the 3D branch improve the perception of local texture. In this way, modality-specific information can be effectively learned, and reasonable 2D-3D interactions enable sufficient knowledge transfer across modalities. We conducted extensive experiments on various autonomous driving benchmarks for both 3D semantic segmentation and 3D object detection. The results showcase the effectiveness of xMSSL in learning useful representations without any annotation, compared to existing approaches.",
+      "publishedAt": "2026-11-16T13:16:35.000Z",
+      "score": 0.35910029158249757
+    },
+    {
+      "title": "BPFD: a resilient back-pressure traffic signal control with flexible phasing and dynamic scheduling",
+      "authors": [
+        "Lei Mo",
+        "Chenxuan Qiu",
+        "Yingtao Ma",
+        "Siyao Zhang",
+        "Zhao Zhang"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006856?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.3532128741336606
+    }
+  ]
+}
