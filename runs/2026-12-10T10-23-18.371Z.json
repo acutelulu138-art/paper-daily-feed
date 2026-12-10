@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-10T10:23:18.371Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Do digital actions improve next-stay prediction beyond mobility routines? An action-realization mobility point process",
+      "authors": [
+        "Dongyue Cun",
+        "Yu Yan",
+        "Ziyuan Gu",
+        "Zhiyuan Liu"
+      ],
+      "journal": "TBS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002309?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.36829584489172784
+    },
+    {
+      "title": "Exploring Key Built Environment Correlates of Age-Specific Post-Pandemic Urban Resilience",
+      "authors": [
+        "Hanew Suh",
+        "Youngchul Kim"
+      ],
+      "journal": "Habitat International",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0197397526003401?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3560830644800913
+    },
+    {
+      "title": "An analytical optimal control method for heterogeneous connected automated vehicle platoons under unreliable communication conditions",
+      "authors": [
+        "Lei Yang",
+        "Zhanbo Sun",
+        "Yafei Liu",
+        "Qiruo Yan",
+        "Linbin Chen"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006911?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.3511445946871106
+    }
+  ]
+}
