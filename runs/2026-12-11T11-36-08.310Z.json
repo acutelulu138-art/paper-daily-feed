@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-11T11:36:08.310Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Towards carbon-efficient urbanization: evidence from three-dimensional urban carbon emission intensity in China",
+      "authors": [
+        "Linlin Ruan",
+        "Wenqi Chen",
+        "Wu Xiao",
+        "Xuemei Bai"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010772?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "score": 0.41358285313272025
+    },
+    {
+      "title": "EBR-MVS: Edge-Localized Bimodal Residual Refinement for Multiview Stereo in Aerial Remote Sensing Imagery",
+      "authors": [
+        "Xiangrong Zhang",
+        "Junxiao Li",
+        "Feixiang Liu",
+        "Jinyue Zhang",
+        "Lianchao Zhang",
+        "Licheng Jiao"
+      ],
+      "journal": "IEEE TGRS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11816298",
+      "abstract": "Accurate depth estimation from aerial remote sensing imagery is essential for dense Earth surface reconstruction. However, adjacent surfaces with distinct elevations often produce competing responses near structural boundaries, leading to blurred or adhesive depth predictions. To address this issue, we propose EBR-MVS, a lightweight residual refinement strategy with architectural plug-and-play compatibility for aerial multiview stereo. Instead of modifying the original matching pipeline, EBR-MVS focuses refinement on potential boundary adhesion regions identified by a lightweight edge localization branch. It further introduces a two-side context-enhanced bimodal residual parameter network (TC-BRPN), which models competing surface residual hypotheses. Within TC-BRPN, the two-side surface context adapter aggregates multiradius contextual evidence from both sides of localized depth transitions, enabling the prediction of two Gaussian residual hypotheses for boundary refinement. The selected residual is modulated by continuous edge confidence, concentrating corrections near structural boundaries while attenuating unnecessary updates in homogeneous regions. Furthermore, edge-localized distribution regularization and BiTV regularization jointly constrain boundary fitting and piecewise-smooth depth estimation. Extensive experiments on the WHU-OMVS, LuoJia-MVS, and WHU datasets demonstrate consistent improvements across representative single-stage and cascaded MVS backbones with limited computational overhead. The code will be available at EBR-MVS",
+      "publishedAt": "2026-11-27T13:16:04.000Z",
+      "score": 0.379676800788295
+    },
+    {
+      "title": "Analyzing and predicting multidirectional cyclist-pedestrian interactive behaviors in different road environments",
+      "authors": [
+        "Qiuyun Luan",
+        "Bo Du",
+        "Cheng Zhang",
+        "Jun Shen"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005471?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.3730661167111631
+    },
+    {
+      "title": "Do smart city pilots promote urban green competitiveness? Evidence from double/debiased machine learning",
+      "authors": [
+        "Hongyuan Shen",
+        "Junyi Zhu",
+        "Panyu Xiong"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011431?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3573216658504127
+    },
+    {
+      "title": "Why don’t people use their preferred transport modes for daily travel? The ‘status quo bias’ perspective",
+      "authors": [
+        "Pengfei Xu",
+        "Xiaodong Guan",
+        "Donggen Wang"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005434?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.3552152868000217
+    },
+    {
+      "title": "Generative artificial intelligence in air transportation: A future workforce perspective on impact, challenges, and policy",
+      "authors": [
+        "Xiaoqian Sun",
+        "Shuang Wang",
+        "Zhuoming Du",
+        "Sebastian Wandelt"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005410?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.357495659750627
+    },
+    {
+      "title": "Modeling e-bike route choice in Washington, DC: A path size logit approach",
+      "authors": [
+        "Yiheng Qian",
+        "Zehui Yin",
+        "Darren M. Scott",
+        "Xiang Yan"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005483?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.3555458916789012
+    },
+    {
+      "title": "Understanding the rhythm of metro ridership from the built environment using time-embedded geovisual explainable AI",
+      "authors": [
+        "Yongheng Feng",
+        "Peng Luo",
+        "Chuan Chen",
+        "Qingyu Wang",
+        "Yeming Lao",
+        "Lingbo Liu",
+        "Tengfei Huang",
+        "Jiaying Xue",
+        "Liqiu Meng"
+      ],
+      "journal": "JAG",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S1569843226006369?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3552786864443947
+    }
+  ]
+}
