@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-12T11:52:42.207Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Managing curb space in smart cities: Opportunities and challenges for emerging urban mobility",
+      "authors": [
+        "Suryakant Buchunde",
+        "Merkebe Getachew Demissie",
+        "Yili (Kelly) Tang"
+      ],
+      "journal": "Cities",
+      "doi": "10.2139/ssrn.6177971",
+      "url": "https://www.sciencedirect.com/science/article/pii/S026427512600747X?dgcid=rss_sd_all",
+      "abstract": "Curb space is a scarce, multifunctional urban resource that supports parking, pick-up/drop-off (PUDO), loading and unloading for commercial vehicles, public transit stops, and outdoor seating for certain businesses. The rise of on-demand mobility services, shared micromobility fleets, autonomous sidewalk delivery robots, and electric vehicle infrastructure has intensified competition for curb space, creating complex management challenges in smart cities. This study systematically reviews existing strategies, predictive modeling techniques, and data collection methods for curb space management, with a focus on emerging urban users. Key factors influencing curb utilization, including user types, traveler behavior, land use, and temporal dynamics, are identified. Management strategies such as flex zones, dynamic pricing, automated enforcement, designated PUDO zones, and real-time digital platforms are evaluated for their potential to optimize curb allocation. Building on these insights, we propose an integrated framework that combines digital curb platforms, predictive demand models, and Pareto-efficient allocation mechanisms to enable real-time, equitable, and adaptive curb space management for both traditional and emerging users. The framework will leverage heterogeneous data streams, from vehicle telematics to micromobility and delivery robot operations, to inform dynamic allocation and minimize conflicts. This study highlights gaps in current research, including limited evaluation of multi-user interactions, multifunctional curb usage, and challenges related to technical integration, privacy, and adoption. The findings provide a foundation for future research on scalable, adaptive, and empirically validated curb management solutions that support efficient, sustainable, and inclusive smart cities.",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.4806250008356549
+    },
+    {
+      "title": "CMDRNet: Coordinate Multi-Scale Dilated and Refinement Network for Real-Time Stereo Perception in Resource-Constrained Autonomous Driving",
+      "authors": [
+        "Bifa Liang",
+        "Yichao Wang",
+        "Yiming Zeng",
+        "Ziyang Hu",
+        "Haifeng Hu",
+        "Jianming Xu",
+        "Dihu Chen"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3739863",
+      "url": "https://doi.org/10.1109/tits.2026.3739863",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.3997659484854415
+    },
+    {
+      "title": "Urban vertical equity under the Matthew Effect: A case study of spatial differentiation of housing prices in Nanjing",
+      "authors": [
+        "Xiqian Wang",
+        "Jingxuan Hu",
+        "Zhijie Yang"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007663?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.39284170757229486
+    },
+    {
+      "title": "Nonlinear associations of the built environment and streetscape perceptions with commuting carbon emissions: An interpretable XGBoost-SHAP analysis using street view imagery in Jinan, China",
+      "authors": [
+        "Yukang Li",
+        "Jianming Ye",
+        "Zhaoqi Li",
+        "Mengmeng Zhu",
+        "Yingbin Li"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011480?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3836981095042438
+    },
+    {
+      "title": "Unveiling Patterns in Public Transportation: A Benchmarking Survey of Graph-Based Deep Learning Approaches",
+      "authors": [
+        "Marcos V. Ferreira",
+        "Matheus Souza",
+        "Tatiane N. Rios",
+        "Islame F. C. Fernandes",
+        "Jorge Nery",
+        "João Gama",
+        "Albert Bifet",
+        "Ricardo A. Rios"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3741405",
+      "url": "https://doi.org/10.1109/tits.2026.3741405",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.35358411537361
+    },
+    {
+      "title": "IEEE Transactions on Intelligent Transportation Systems Information for Authors",
+      "authors": [],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3755440",
+      "url": "https://doi.org/10.1109/tits.2026.3755440",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.4751225437803298
+    },
+    {
+      "title": "IEEE Transactions on Intelligent Transportation Systems Publication Information",
+      "authors": [],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3755441",
+      "url": "https://doi.org/10.1109/tits.2026.3755441",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.444559085017864
+    },
+    {
+      "title": "Arterial network traffic state prediction with connected vehicle data: An abnormality-aware spatiotemporal network",
+      "authors": [
+        "Lei Han",
+        "Mohamed Abdel-Aty",
+        "Yang-Jun Joo"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006972?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.43012150926781884
+    },
+    {
+      "title": "BIPP: Bidirectional Interactive Prediction and Planning Toward Safe and Efficient Autonomous Driving",
+      "authors": [
+        "Xiang Zhao",
+        "Keqiang Li",
+        "Jianqiang Wang",
+        "Yunhao Hu",
+        "Hanxiao Ren",
+        "Yugong Luo"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3730243",
+      "url": "https://doi.org/10.1109/tits.2026.3730243",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.42847956288246936
+    },
+    {
+      "title": "Spatiotemporal Collaborative Optimization Control Method for Multilane Merging Areas in Connected Traffic Environments",
+      "authors": [
+        "Xiancai Jiang",
+        "Xinyue Zhang",
+        "Cong Xu",
+        "Deqi Chen"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3738758",
+      "url": "https://doi.org/10.1109/tits.2026.3738758",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.4281900472154259
+    }
+  ]
+}
