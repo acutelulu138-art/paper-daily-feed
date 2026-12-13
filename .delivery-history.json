@@ -2,10 +2,6 @@
   "version": 1,
   "delivered": [
     {
-      "fingerprint": "8bff79ab3e408d73bfe85393521ec040b8c57973b4ea6aeb83f70c6cec40a893",
-      "deliveredAt": "2026-06-16T00:02:23.410Z"
-    },
-    {
       "fingerprint": "cbb6bc3783ff413d92574959399fc76db775944c16ceaa833d7522efdba7e149",
       "deliveredAt": "2026-06-16T23:49:29.119Z"
     },
@@ -2244,6 +2240,34 @@
     {
       "fingerprint": "b54532673c7fd1d9c28b103bb60fe3df98cc49e17a2394ac76325d7194064b85",
       "deliveredAt": "2026-12-12T11:52:42.207Z"
+    },
+    {
+      "fingerprint": "b451eda6411ef8a187ed0bbf934d48a4a716569642f526d7b9c964f508947b6e",
+      "deliveredAt": "2026-12-13T09:41:45.832Z"
+    },
+    {
+      "fingerprint": "fb303cdfb89a71336fdeb5aa578ad8a7de7baeafbade382b73e91cb2012c80ba",
+      "deliveredAt": "2026-12-13T09:41:45.832Z"
+    },
+    {
+      "fingerprint": "3795dd90cacd27d0059200e23ab0b2dfcc5bf260c8060ce6c46d53c55e94f3c1",
+      "deliveredAt": "2026-12-13T09:41:45.832Z"
+    },
+    {
+      "fingerprint": "aff63d04aee08668c7c8d7eae52e82d3aefc0b7cca409e3f8343d2e944e74b5d",
+      "deliveredAt": "2026-12-13T09:41:45.832Z"
+    },
+    {
+      "fingerprint": "99b6749785e5ab8eb74a76eddf4e0a0b8f9e1d95239a68448eea48bb8ccd7251",
+      "deliveredAt": "2026-12-13T09:41:45.832Z"
+    },
+    {
+      "fingerprint": "c4919e64985abd2277f0c4b80a1bdb9641d840f1155586adea7ddfb6921c1afe",
+      "deliveredAt": "2026-12-13T09:41:45.832Z"
+    },
+    {
+      "fingerprint": "2f4ac476d0c74a3cea5370f6509e49b149a89d1a379b6f949b522104216a2b51",
+      "deliveredAt": "2026-12-13T09:41:45.832Z"
     }
   ]
 }
