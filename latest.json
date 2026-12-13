@@ -1,154 +1,109 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T11:52:42.207Z",
+  "generatedAt": "2026-12-13T09:41:45.832Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Managing curb space in smart cities: Opportunities and challenges for emerging urban mobility",
+      "title": "Discovering spatial and socioeconomic patterns of public views on transportation facilities: A prompt-based LLM approach",
       "authors": [
-        "Suryakant Buchunde",
-        "Merkebe Getachew Demissie",
-        "Yili (Kelly) Tang"
+        "Yingrui Zhao",
+        "Kathleen Stewart"
       ],
-      "journal": "Cities",
-      "doi": "10.2139/ssrn.6177971",
-      "url": "https://www.sciencedirect.com/science/article/pii/S026427512600747X?dgcid=rss_sd_all",
-      "abstract": "Curb space is a scarce, multifunctional urban resource that supports parking, pick-up/drop-off (PUDO), loading and unloading for commercial vehicles, public transit stops, and outdoor seating for certain businesses. The rise of on-demand mobility services, shared micromobility fleets, autonomous sidewalk delivery robots, and electric vehicle infrastructure has intensified competition for curb space, creating complex management challenges in smart cities. This study systematically reviews existing strategies, predictive modeling techniques, and data collection methods for curb space management, with a focus on emerging urban users. Key factors influencing curb utilization, including user types, traveler behavior, land use, and temporal dynamics, are identified. Management strategies such as flex zones, dynamic pricing, automated enforcement, designated PUDO zones, and real-time digital platforms are evaluated for their potential to optimize curb allocation. Building on these insights, we propose an integrated framework that combines digital curb platforms, predictive demand models, and Pareto-efficient allocation mechanisms to enable real-time, equitable, and adaptive curb space management for both traditional and emerging users. The framework will leverage heterogeneous data streams, from vehicle telematics to micromobility and delivery robot operations, to inform dynamic allocation and minimize conflicts. This study highlights gaps in current research, including limited evaluation of multi-user interactions, multifunctional curb usage, and challenges related to technical integration, privacy, and adoption. The findings provide a foundation for future research on scalable, adaptive, and empirically validated curb management solutions that support efficient, sustainable, and inclusive smart cities.",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.4806250008356549
-    },
-    {
-      "title": "CMDRNet: Coordinate Multi-Scale Dilated and Refinement Network for Real-Time Stereo Perception in Resource-Constrained Autonomous Driving",
-      "authors": [
-        "Bifa Liang",
-        "Yichao Wang",
-        "Yiming Zeng",
-        "Ziyang Hu",
-        "Haifeng Hu",
-        "Jianming Xu",
-        "Dihu Chen"
-      ],
-      "journal": "IEEE T-ITS",
-      "doi": "10.1109/tits.2026.3739863",
-      "url": "https://doi.org/10.1109/tits.2026.3739863",
+      "journal": "CEUS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S019897152600178X?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.3997659484854415
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.44508672309922354
     },
     {
-      "title": "Urban vertical equity under the Matthew Effect: A case study of spatial differentiation of housing prices in Nanjing",
+      "title": "Exploring the role of built environment and regional context in promoting bicycle commuting: A neighborhood-level analysis in the United States",
       "authors": [
-        "Xiqian Wang",
-        "Jingxuan Hu",
-        "Zhijie Yang"
+        "Abbas Sheykhfard",
+        "Nicholas N. Ferenchak"
       ],
       "journal": "Cities",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007663?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007547?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.39284170757229486
+      "score": 0.3721516206190649
     },
     {
-      "title": "Nonlinear associations of the built environment and streetscape perceptions with commuting carbon emissions: An interpretable XGBoost-SHAP analysis using street view imagery in Jinan, China",
+      "title": "Know unreported roadway incidents in real-time: Early traffic anomaly detection",
       "authors": [
-        "Yukang Li",
-        "Jianming Ye",
-        "Zhaoqi Li",
-        "Mengmeng Zhu",
-        "Yingbin Li"
-      ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011480?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.3836981095042438
-    },
-    {
-      "title": "Unveiling Patterns in Public Transportation: A Benchmarking Survey of Graph-Based Deep Learning Approaches",
-      "authors": [
-        "Marcos V. Ferreira",
-        "Matheus Souza",
-        "Tatiane N. Rios",
-        "Islame F. C. Fernandes",
-        "Jorge Nery",
-        "João Gama",
-        "Albert Bifet",
-        "Ricardo A. Rios"
-      ],
-      "journal": "IEEE T-ITS",
-      "doi": "10.1109/tits.2026.3741405",
-      "url": "https://doi.org/10.1109/tits.2026.3741405",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.35358411537361
-    },
-    {
-      "title": "IEEE Transactions on Intelligent Transportation Systems Information for Authors",
-      "authors": [],
-      "journal": "IEEE T-ITS",
-      "doi": "10.1109/tits.2026.3755440",
-      "url": "https://doi.org/10.1109/tits.2026.3755440",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.4751225437803298
-    },
-    {
-      "title": "IEEE Transactions on Intelligent Transportation Systems Publication Information",
-      "authors": [],
-      "journal": "IEEE T-ITS",
-      "doi": "10.1109/tits.2026.3755441",
-      "url": "https://doi.org/10.1109/tits.2026.3755441",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.444559085017864
-    },
-    {
-      "title": "Arterial network traffic state prediction with connected vehicle data: An abnormality-aware spatiotemporal network",
-      "authors": [
-        "Lei Han",
-        "Mohamed Abdel-Aty",
-        "Yang-Jun Joo"
+        "Haocheng Duan",
+        "Hao Wu",
+        "Sean Qian"
       ],
       "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006972?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006753?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.43012150926781884
+      "score": 0.39959597076401415
     },
     {
-      "title": "BIPP: Bidirectional Interactive Prediction and Planning Toward Safe and Efficient Autonomous Driving",
+      "title": "SAFE-CITY-AI: Responsible governance of AI-enabled surveillance for mega sporting events",
       "authors": [
-        "Xiang Zhao",
-        "Keqiang Li",
-        "Jianqiang Wang",
-        "Yunhao Hu",
-        "Hanxiao Ren",
-        "Yugong Luo"
+        "Sk Tahsin Hossain",
+        "Tan Yigitcanlar",
+        "Nathalie Crutzen",
+        "David M. Herold",
+        "Nadine Kathrin Ostern",
+        "Paul Pao-Yen Wu"
       ],
-      "journal": "IEEE T-ITS",
-      "doi": "10.1109/tits.2026.3730243",
-      "url": "https://doi.org/10.1109/tits.2026.3730243",
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007523?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.42847956288246936
+      "score": 0.3975957374802113
     },
     {
-      "title": "Spatiotemporal Collaborative Optimization Control Method for Multilane Merging Areas in Connected Traffic Environments",
+      "title": "LLM-guided causal discovery for electric vehicle charging decisions in urban mobility systems",
       "authors": [
-        "Xiancai Jiang",
-        "Xinyue Zhang",
-        "Cong Xu",
-        "Deqi Chen"
+        "Tongtong Shi",
+        "Meiting Tu",
+        "Kai Strunz",
+        "Xiyang Chu",
+        "Dominique Gruyer",
+        "Ye Li"
       ],
-      "journal": "IEEE T-ITS",
-      "doi": "10.1109/tits.2026.3738758",
-      "url": "https://doi.org/10.1109/tits.2026.3738758",
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006716?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.365513007017401
+    },
+    {
+      "title": "Street characteristics and obesity: Evidence from Toronto and Greater Manchester using a scalable GeoAI framework",
+      "authors": [
+        "Wei Zheng",
+        "Hanlin Zhou",
+        "Razieh Zandieh",
+        "Jue Wang"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007456?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.4281900472154259
+      "score": 0.35796086113654957
+    },
+    {
+      "title": "Freight in the 15-min city: An exploration of key concepts",
+      "authors": [
+        "Daniela Paddeu",
+        "Lóránt Tavasszy"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007079?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.3535195110363256
     }
   ]
 }
