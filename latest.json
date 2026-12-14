@@ -1,109 +1,56 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T09:41:45.832Z",
+  "generatedAt": "2026-12-14T10:01:38.234Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Discovering spatial and socioeconomic patterns of public views on transportation facilities: A prompt-based LLM approach",
+      "title": "Who Pays for urban Sprawl? travel Behavior, time Valuation, and congestion burden in Yaoundé’s satellite corridors",
       "authors": [
-        "Yingrui Zhao",
-        "Kathleen Stewart"
+        "Anehmbom Ghoutum",
+        "Nkweauseh Reginald Longfor",
+        "Aloysious Kohtem Lebga",
+        "John Joseph Puthenkalam",
+        "Xuepeng Qian"
       ],
-      "journal": "CEUS",
+      "journal": "TBS",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S019897152600178X?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002346?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.44508672309922354
+      "score": 0.3949330138149544
     },
     {
-      "title": "Exploring the role of built environment and regional context in promoting bicycle commuting: A neighborhood-level analysis in the United States",
+      "title": "DREAM-Net: A dynamic relation-adaptive multi-scale expert network for traffic forecasting",
       "authors": [
-        "Abbas Sheykhfard",
-        "Nicholas N. Ferenchak"
-      ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007547?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.3721516206190649
-    },
-    {
-      "title": "Know unreported roadway incidents in real-time: Early traffic anomaly detection",
-      "authors": [
-        "Haocheng Duan",
-        "Hao Wu",
-        "Sean Qian"
+        "Chun Yang",
+        "Can Li",
+        "Chunhui Yu",
+        "Zicheng Su",
+        "Wei Ma",
+        "Wanjing Ma"
       ],
       "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006753?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007047?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.39959597076401415
+      "score": 0.39414341509237244
     },
     {
-      "title": "SAFE-CITY-AI: Responsible governance of AI-enabled surveillance for mega sporting events",
+      "title": "Quantifying the recreational value of urban parks and its determinants: A big data analysis using smartphone mobility data",
       "authors": [
-        "Sk Tahsin Hossain",
-        "Tan Yigitcanlar",
-        "Nathalie Crutzen",
-        "David M. Herold",
-        "Nadine Kathrin Ostern",
-        "Paul Pao-Yen Wu"
+        "Zipeng Guo",
+        "Yang Song",
+        "Hyewon Yoon",
+        "Yunpei Zhang",
+        "Bo Zhang"
       ],
       "journal": "Cities",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007523?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011509?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.3975957374802113
-    },
-    {
-      "title": "LLM-guided causal discovery for electric vehicle charging decisions in urban mobility systems",
-      "authors": [
-        "Tongtong Shi",
-        "Meiting Tu",
-        "Kai Strunz",
-        "Xiyang Chu",
-        "Dominique Gruyer",
-        "Ye Li"
-      ],
-      "journal": "TR_C",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006716?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.365513007017401
-    },
-    {
-      "title": "Street characteristics and obesity: Evidence from Toronto and Greater Manchester using a scalable GeoAI framework",
-      "authors": [
-        "Wei Zheng",
-        "Hanlin Zhou",
-        "Razieh Zandieh",
-        "Jue Wang"
-      ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007456?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.35796086113654957
-    },
-    {
-      "title": "Freight in the 15-min city: An exploration of key concepts",
-      "authors": [
-        "Daniela Paddeu",
-        "Lóránt Tavasszy"
-      ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126007079?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.3535195110363256
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3909292164351796
     }
   ]
 }

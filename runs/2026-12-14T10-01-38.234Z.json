@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-14T10:01:38.234Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Who Pays for urban Sprawl? travel Behavior, time Valuation, and congestion burden in Yaoundé’s satellite corridors",
+      "authors": [
+        "Anehmbom Ghoutum",
+        "Nkweauseh Reginald Longfor",
+        "Aloysious Kohtem Lebga",
+        "John Joseph Puthenkalam",
+        "Xuepeng Qian"
+      ],
+      "journal": "TBS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002346?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.3949330138149544
+    },
+    {
+      "title": "DREAM-Net: A dynamic relation-adaptive multi-scale expert network for traffic forecasting",
+      "authors": [
+        "Chun Yang",
+        "Can Li",
+        "Chunhui Yu",
+        "Zicheng Su",
+        "Wei Ma",
+        "Wanjing Ma"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007047?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.39414341509237244
+    },
+    {
+      "title": "Quantifying the recreational value of urban parks and its determinants: A big data analysis using smartphone mobility data",
+      "authors": [
+        "Zipeng Guo",
+        "Yang Song",
+        "Hyewon Yoon",
+        "Yunpei Zhang",
+        "Bo Zhang"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011509?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3909292164351796
+    }
+  ]
+}
