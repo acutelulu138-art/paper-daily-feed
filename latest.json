@@ -1,56 +1,163 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T10:01:38.234Z",
+  "generatedAt": "2026-12-15T16:03:33.736Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Who Pays for urban Sprawl? travel Behavior, time Valuation, and congestion burden in Yaoundé’s satellite corridors",
+      "title": "The impact of inter-prefectural transportation plans on traffic flow and disparities",
       "authors": [
-        "Anehmbom Ghoutum",
-        "Nkweauseh Reginald Longfor",
-        "Aloysious Kohtem Lebga",
-        "John Joseph Puthenkalam",
-        "Xuepeng Qian"
+        "Yuki Shiraishi"
       ],
-      "journal": "TBS",
+      "journal": "TR_A",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002346?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005550?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.3949330138149544
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.5212679795479682
     },
     {
-      "title": "DREAM-Net: A dynamic relation-adaptive multi-scale expert network for traffic forecasting",
+      "title": "Beyond static accessibility: Agent‑based evacuation modeling of disaster prevention green spaces in high-density cities",
       "authors": [
-        "Chun Yang",
-        "Can Li",
-        "Chunhui Yu",
-        "Zicheng Su",
-        "Wei Ma",
-        "Wanjing Ma"
+        "Shining Zhang",
+        "Chengxi Tao",
+        "Conghui Zhou"
+      ],
+      "journal": "Landscape and Urban Planning",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0169204626002756?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.4303431549659599
+    },
+    {
+      "title": "Human-Interactive Anomaly Detection Benchmark in Real-Transportation Scenarios",
+      "authors": [
+        "Yan Cai",
+        "Junyu Lu",
+        "Ruhao Liu",
+        "Shang Wang",
+        "Shicheng Zhang",
+        "Yuzhe Zhou",
+        "Yang Rao",
+        "Yi Xie",
+        "Huaidong Zhang",
+        "Xuemiao Xu"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3742534",
+      "url": "https://doi.org/10.1109/tits.2026.3742534",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.4153760607579198
+    },
+    {
+      "title": "Optimal control modeling for switched systems in traffic evacuation",
+      "authors": [
+        "Yanglan Wang",
+        "Maria Laura Delle Monache",
+        "Yaobin Yang",
+        "Kenichi Soga"
       ],
       "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007047?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007035?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.39414341509237244
+      "score": 0.41107070237895865
     },
     {
-      "title": "Quantifying the recreational value of urban parks and its determinants: A big data analysis using smartphone mobility data",
+      "title": "Value-Decomposed Reinforcement Learning Framework for Taxiway Routing With Hierarchical Conflict-Aware Observations",
       "authors": [
-        "Zipeng Guo",
-        "Yang Song",
-        "Hyewon Yoon",
-        "Yunpei Zhang",
-        "Bo Zhang"
+        "Shizhong Zhou",
+        "Haifeng Liu",
+        "Zheng Zhang",
+        "Shiyu Zhang",
+        "Bo Yang",
+        "Yi Lin"
       ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011509?dgcid=rss_sd_all",
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3741669",
+      "url": "https://doi.org/10.1109/tits.2026.3741669",
       "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.3909292164351796
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.39653306201559935
+    },
+    {
+      "title": "AMTPP: Learning to predict individual mobility trips with attentive marked temporal point processes",
+      "authors": [
+        "Yihong Tang",
+        "Yuankai Wu",
+        "Zhanhong Cheng",
+        "Hamzeh Alizadeh",
+        "Lijun Sun"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26006960?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.3963989861379966
+    },
+    {
+      "title": "On the Tradeoff at Autonomous Intersections: Mobility Versus Sustainability",
+      "authors": [
+        "Haoran Jiang",
+        "Yingying Zhao",
+        "Yan Li",
+        "Yangsheng Jiang",
+        "Zhihong Yao",
+        "Zhengbing He"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3739120",
+      "url": "https://doi.org/10.1109/tits.2026.3739120",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.38174820467225334
+    },
+    {
+      "title": "From One to Many: A Dataset to Assess 20-Minute Neighbourhoods Across Walking Speeds",
+      "authors": [
+        "Alessia Calafiore"
+      ],
+      "journal": "Scientific Data",
+      "doi": "10.1038/s41597-026-09062-6",
+      "url": "https://www.nature.com/articles/s41597-026-09062-6",
+      "abstract": "Abstract This paper presents an open geospatial dataset providing a 15-class typology of walk access to essential services - the Walk Access Combined Typology (WACT) - across 38,664 Scottish Output Areas in settlements with more than 3,000 inhabitants, that account for the variation in walking speed. Points of interest (POIs) compiled from multiple sources are mapped to the Scottish Local Living Framework and used as destinations in the R5 routing engine (through r5r), set to walking mode, to calculate street network-based travel times from each Output Area (OA) at eleven walking speeds (30–90 m/min). The dataset combines two complementary dimensions of walk access to services: 1) the default walk accessibility score levels, which classify areas into tertiles based on the number of essential services reachable within a 10-minute walk at the default walking speed (60 m/min), and 2) the walking-speed accessibility profiles, which are 5 typical patterns of how the service counts reachable within a 10-minute walk varies across walking speeds obtained through K-means clustering. This combined 5 × 3 typology is provided along with its components, linking each OA with the three accessibility score levels at the default speed and the five walking-speed accessibility profiles, as well as to the accessibility values disaggregated by walking speed and Local Living Framework theme.",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "score": 0.3814881884036335
+    },
+    {
+      "title": "AMTSPN: An Anomaly-Aware Multi-Source Traffic State Perception Network for Accurate Traffic Flow Prediction",
+      "authors": [
+        "Yizhou Liu",
+        "Yunchang Cheng",
+        "Xinzheng Niu",
+        "Jiahui Zhu",
+        "Philippe Fournier-Viger"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3740097",
+      "url": "https://doi.org/10.1109/tits.2026.3740097",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.3759742209400185
+    },
+    {
+      "title": "Fusing multi-intelligent spatial models for dynamic assessment of road network safety resilience to rainfall-induced geo-hazards",
+      "authors": [
+        "Jiaying Li",
+        "Weidong Wang",
+        "Zheng Han",
+        "Zhichao Wang",
+        "Chongzheng Zhu"
+      ],
+      "journal": "IJGIS",
+      "doi": "10.1080/13658816.2026.2776455",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2776455?af=R",
+      "abstract": ".",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "score": 0.36854179188831354
     }
   ]
 }
