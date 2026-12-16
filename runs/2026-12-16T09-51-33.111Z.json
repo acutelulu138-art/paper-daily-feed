@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-16T09:51:33.111Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Mitigating port-city congestion through low-altitude passenger transport: An evolutionary game analysis of passenger–freight interactions",
+      "authors": [
+        "Bo Lin",
+        "Zheng Nan",
+        "Yuhao Cheng"
+      ],
+      "journal": "TBS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002401?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.3668023442262034
+    },
+    {
+      "title": "Strong increase in urban green space exposure but obvious decline in its equity under rapid urbanization in China",
+      "authors": [
+        "Baosen Huang",
+        "Wenbo Wang",
+        "Boyang Zhang",
+        "Fanyue Meng",
+        "Xinyu Wang",
+        "Jiali Wang",
+        "Manshi Li",
+        "Peng Ji",
+        "Zhibin Ren"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010784?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.35319010659625977
+    }
+  ]
+}
