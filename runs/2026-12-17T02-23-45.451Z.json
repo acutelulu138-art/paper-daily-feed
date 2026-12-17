@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-17T02:23:45.451Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Does urban compactness reduce emergency response times and traffic fatality rates?",
+      "authors": [
+        "Seyed Sajjad Abdollahpour",
+        "Shima Hamidi",
+        "Ebrahim Azimi",
+        "Reid Ewing"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005586?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.4464604406787401
+    },
+    {
+      "title": "Transport costs, commuting time, and labour market outcomes: evidence from an informal urban transport system",
+      "authors": [
+        "Moses Mwale",
+        "Nakirijja Judith Flavia",
+        "Nicholas Mukisa",
+        "Robert Kyukyu"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005537?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.35419230301603527
+    },
+    {
+      "title": "A CIM-Based Framework Integrating LCSA and Operations Research for Sustainable Urban Road Corridor Optimization",
+      "authors": [
+        "Julianna Crippa",
+        "Cassia Maria Lie Ugaya"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010875?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "score": 0.41868219169781973
+    }
+  ]
+}

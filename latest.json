@@ -1,41 +1,50 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T09:51:33.111Z",
+  "generatedAt": "2026-12-17T02:23:45.451Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Mitigating port-city congestion through low-altitude passenger transport: An evolutionary game analysis of passenger–freight interactions",
+      "title": "Does urban compactness reduce emergency response times and traffic fatality rates?",
       "authors": [
-        "Bo Lin",
-        "Zheng Nan",
-        "Yuhao Cheng"
+        "Seyed Sajjad Abdollahpour",
+        "Shima Hamidi",
+        "Ebrahim Azimi",
+        "Reid Ewing"
       ],
-      "journal": "TBS",
+      "journal": "TR_A",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002401?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005586?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.3668023442262034
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.4464604406787401
     },
     {
-      "title": "Strong increase in urban green space exposure but obvious decline in its equity under rapid urbanization in China",
+      "title": "Transport costs, commuting time, and labour market outcomes: evidence from an informal urban transport system",
       "authors": [
-        "Baosen Huang",
-        "Wenbo Wang",
-        "Boyang Zhang",
-        "Fanyue Meng",
-        "Xinyu Wang",
-        "Jiali Wang",
-        "Manshi Li",
-        "Peng Ji",
-        "Zhibin Ren"
+        "Moses Mwale",
+        "Nakirijja Judith Flavia",
+        "Nicholas Mukisa",
+        "Robert Kyukyu"
       ],
-      "journal": "Cities",
+      "journal": "TR_A",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126010784?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005537?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.35319010659625977
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.35419230301603527
+    },
+    {
+      "title": "A CIM-Based Framework Integrating LCSA and Operations Research for Sustainable Urban Road Corridor Optimization",
+      "authors": [
+        "Julianna Crippa",
+        "Cassia Maria Lie Ugaya"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726010875?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "score": 0.41868219169781973
     }
   ]
 }
