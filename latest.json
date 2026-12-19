@@ -1,79 +1,86 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T01:30:17.615Z",
+  "generatedAt": "2026-12-19T01:17:21.216Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "PTN-CVGL: A Perspective Transformation Network-Based Framework for Cross-View Geo-Localization",
+      "title": "Accessibility calculator: open-source QGIS plugin for transportation planning and analysis",
       "authors": [
-        "Jun Wang",
-        "Yi Qin",
-        "Ziyang Meng"
+        "Itzhak Benenson",
+        "Igor Shusterman",
+        "Aleksey Ogulenko"
       ],
-      "journal": "IEEE TGRS",
+      "journal": "CEUS",
       "doi": null,
-      "url": "http://ieeexplore.ieee.org/document/11827446",
-      "abstract": "The cross-view geo-localization (CVGL) task aims to estimate the geographic location of a local query image by matching it against a georeferenced satellite database captured from a disparate viewpoint. The primary challenge lies in the drastic geometric discrepancies caused by the differences in viewing angles between uncrewed aerial vehicle (UAV) images and orthographic satellite maps. Existing methods typically rely on direct matching, which is prone to noise from viewpoint discrepancies, or depend on geometric and generative preprocessing. However, these alternatives are often constrained by their reliance on precise sensor data and frequently produce geometrically unfaithful textures. To address these issues, we propose PTN-CVGL, a perspective transformation network-based framework for CVGL that explicitly tackles geometric misalignment of UAV and satellite imagery. The first contribution is to design an adaptive inverse perspective mapping network (AIPM-Net) that learns the homography matrix to warp UAV images into those from a pseudo-nadir view, thereby aligning the spatial layout with respect to the satellite maps. Furthermore, to extract robust representations, we design a dynamic tanh-based mixer (DyT-Mixer) that adapts dynamic tanh to cross-view feature aggregation, replacing rigid normalization with learnable activation-based calibration. This design adaptively bounds extreme activations while preserving magnitude-sensitive semantic cues inherent in the foundation model. Finally, a global pitch angle variation (GPAV) dataset is constructed, covering a comprehensive range of pitch angles from 5° to 75° to remedy the lack of flight attitude diversity in existing benchmarks. Extensive experiments demonstrate that the proposed method achieves the best UAV-to-satellite R@1 and AP on the University-1652 dataset, while exhibiting superior robustness against extreme perspective shifts on the GPAV benchmark. The datasets and code will be released at https://github.com/Gertrud-Barkhorn/PTN-CVGL",
-      "publishedAt": "2026-12-03T13:17:40.000Z",
-      "score": 0.44125644179705087
+      "url": "https://www.sciencedirect.com/science/article/pii/S0198971526001791?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.4804222777040491
     },
     {
-      "title": "Probing urban recurrent congestion risks through the physical environment: an explainable framework based on street view imagery",
+      "title": "Planning at multiple speeds: Municipal policy and children's mobility in medium-sized and rural municipalities",
       "authors": [
-        "Yandi Song",
-        "Yan Zhang",
-        "Yao Yao"
-      ],
-      "journal": "IJGIS",
-      "doi": "10.1080/13658816.2026.2776443",
-      "url": "https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2776443?af=R",
-      "abstract": ".",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "score": 0.40646463962448565
-    },
-    {
-      "title": "Same city, different resilience? A meta-narrative review of multifaceted urban resilience",
-      "authors": [
-        "Jianting Yao",
-        "Jiebing Wu"
+        "B. Silva-Sousa",
+        "C. Vicente",
+        "S. Martin",
+        "J. António",
+        "J. Abreu",
+        "J. Monteiro",
+        "D. Rodrigues"
       ],
       "journal": "Cities",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011030?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012199?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "score": 0.3591219468485574
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.42096445149139844
     },
     {
-      "title": "From rainfall to road-network functionality: transferable graph forecasting for flood-disrupted transportation networks",
+      "title": "Integrated land-air mobility: A unified modeling framework for network design with park-and-ride",
       "authors": [
-        "Junyan Wang",
-        "Naiyu Wang"
+        "Honggang Zhang",
+        "Qian Liu",
+        "Shuaian Wang",
+        "Yuting Ding",
+        "Zhiyuan Liu"
       ],
       "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007072?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007059?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.36410712510583937
+      "score": 0.39683137966293447
     },
     {
-      "title": "Flexible fleet formation for post-event dispersal under queuing bottlenecks",
+      "title": "Integrating explainable AI analytics with operational tools for smart gender-responsive public transport safety solutions",
       "authors": [
-        "Mei Qin",
-        "Feng Li",
-        "Huijun Sun",
-        "Xiaojing Chen",
-        "Hui Wang",
-        "Jianjun Wu",
-        "Ziyou Gao"
+        "Gabriella Mazzulla",
+        "Thérèse Bajada",
+        "Laura Eboli"
       ],
-      "journal": "TR_C",
+      "journal": "TR_A",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007126?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005628?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.36114310298494456
+      "score": 0.38690678361310277
+    },
+    {
+      "title": "Research note: a GeoAI framework for pathway-level urban park use analysis integrating computational perception and explainable modeling",
+      "authors": [
+        "Ruochen Ma",
+        "Sihan Zhang",
+        "Yuhui Liao",
+        "Yan Tang",
+        "Yunchen Xu",
+        "Katsunori Furuya"
+      ],
+      "journal": "Landscape and Urban Planning",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0169204626002914?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.3646652609667111
     }
   ]
 }

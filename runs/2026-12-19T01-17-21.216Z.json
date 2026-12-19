@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-19T01:17:21.216Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Accessibility calculator: open-source QGIS plugin for transportation planning and analysis",
+      "authors": [
+        "Itzhak Benenson",
+        "Igor Shusterman",
+        "Aleksey Ogulenko"
+      ],
+      "journal": "CEUS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0198971526001791?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.4804222777040491
+    },
+    {
+      "title": "Planning at multiple speeds: Municipal policy and children's mobility in medium-sized and rural municipalities",
+      "authors": [
+        "B. Silva-Sousa",
+        "C. Vicente",
+        "S. Martin",
+        "J. António",
+        "J. Abreu",
+        "J. Monteiro",
+        "D. Rodrigues"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012199?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.42096445149139844
+    },
+    {
+      "title": "Integrated land-air mobility: A unified modeling framework for network design with park-and-ride",
+      "authors": [
+        "Honggang Zhang",
+        "Qian Liu",
+        "Shuaian Wang",
+        "Yuting Ding",
+        "Zhiyuan Liu"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007059?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.39683137966293447
+    },
+    {
+      "title": "Integrating explainable AI analytics with operational tools for smart gender-responsive public transport safety solutions",
+      "authors": [
+        "Gabriella Mazzulla",
+        "Thérèse Bajada",
+        "Laura Eboli"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005628?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.38690678361310277
+    },
+    {
+      "title": "Research note: a GeoAI framework for pathway-level urban park use analysis integrating computational perception and explainable modeling",
+      "authors": [
+        "Ruochen Ma",
+        "Sihan Zhang",
+        "Yuhui Liao",
+        "Yan Tang",
+        "Yunchen Xu",
+        "Katsunori Furuya"
+      ],
+      "journal": "Landscape and Urban Planning",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0169204626002914?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.3646652609667111
+    }
+  ]
+}
