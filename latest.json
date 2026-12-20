@@ -1,86 +1,83 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T01:17:21.216Z",
+  "generatedAt": "2026-12-20T00:56:28.467Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Accessibility calculator: open-source QGIS plugin for transportation planning and analysis",
+      "title": "The impact of shared autonomous vehicles in microtransit systems: A case study in Atlanta",
       "authors": [
-        "Itzhak Benenson",
-        "Igor Shusterman",
-        "Aleksey Ogulenko"
-      ],
-      "journal": "CEUS",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0198971526001791?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.4804222777040491
-    },
-    {
-      "title": "Planning at multiple speeds: Municipal policy and children's mobility in medium-sized and rural municipalities",
-      "authors": [
-        "B. Silva-Sousa",
-        "C. Vicente",
-        "S. Martin",
-        "J. António",
-        "J. Abreu",
-        "J. Monteiro",
-        "D. Rodrigues"
-      ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012199?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.42096445149139844
-    },
-    {
-      "title": "Integrated land-air mobility: A unified modeling framework for network design with park-and-ride",
-      "authors": [
-        "Honggang Zhang",
-        "Qian Liu",
-        "Shuaian Wang",
-        "Yuting Ding",
-        "Zhiyuan Liu"
+        "Jason Lu",
+        "Tejas Santanam",
+        "Hongzhao Guan",
+        "Connor Riley",
+        "Meen-Sung Kim",
+        "Anthony Trasatti",
+        "Neda Masoud",
+        "Pascal Van Hentenryck"
       ],
       "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007059?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X2600714X?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.39683137966293447
+      "score": 0.39641151968267757
     },
     {
-      "title": "Integrating explainable AI analytics with operational tools for smart gender-responsive public transport safety solutions",
+      "title": "Spatially competing with or complementary to conventional public transport? Exploring the spatial distribution of customized bus services in Shenzhen, China",
       "authors": [
-        "Gabriella Mazzulla",
-        "Thérèse Bajada",
-        "Laura Eboli"
+        "Rong Zheng",
+        "Donggen Wang"
       ],
       "journal": "TR_A",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005628?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005501?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.38690678361310277
+      "score": 0.3752864563819729
     },
     {
-      "title": "Research note: a GeoAI framework for pathway-level urban park use analysis integrating computational perception and explainable modeling",
+      "title": "Can AI help citizens understand urban planning rules? Evidence from a comparative study of chatbot and search-based support",
       "authors": [
-        "Ruochen Ma",
-        "Sihan Zhang",
-        "Yuhui Liao",
-        "Yan Tang",
-        "Yunchen Xu",
-        "Katsunori Furuya"
+        "Milad Malekzadeh"
       ],
-      "journal": "Landscape and Urban Planning",
+      "journal": "Cities",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0169204626002914?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012229?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.3646652609667111
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.37691880051830734
+    },
+    {
+      "title": "Pathways to transportation decarbonization planning in U.S. metropolitan areas: Evidence from state- and regional-level climate action plans",
+      "authors": [
+        "Yufei Wang",
+        "Shengxiao (Alex) Li",
+        "Lauren Ames Fischer"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005549?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.37069775184366627
+    },
+    {
+      "title": "Toward Safe and Socialized Autonomous Driving in Lane Change Scenarios: Risk-Aware Maskable Reinforcement Learning With Pareto-Based Guidance",
+      "authors": [
+        "Zhiming Fang",
+        "Jie He",
+        "Pengcheng Qin",
+        "Haoze Chen",
+        "Shijiao Yuan",
+        "Changjian Zhang",
+        "Xintong Yan"
+      ],
+      "journal": "IEEE T-ITS",
+      "doi": "10.1109/tits.2026.3741086",
+      "url": "https://doi.org/10.1109/tits.2026.3741086",
+      "abstract": "",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "score": 0.35356918982920693
     }
   ]
 }
