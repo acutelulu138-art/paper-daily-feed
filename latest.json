@@ -1,83 +1,36 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T00:56:28.467Z",
+  "generatedAt": "2026-12-21T01:16:29.649Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "The impact of shared autonomous vehicles in microtransit systems: A case study in Atlanta",
+      "title": "How control transitions shape traffic throughput under partial automation: An analytical semi-Markov framework",
       "authors": [
-        "Jason Lu",
-        "Tejas Santanam",
-        "Hongzhao Guan",
-        "Connor Riley",
-        "Meen-Sung Kim",
-        "Anthony Trasatti",
-        "Neda Masoud",
-        "Pascal Van Hentenryck"
+        "Zihao Li",
+        "Fan Pu",
+        "Soyoung Ahn",
+        "Yang Zhou"
       ],
       "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X2600714X?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007114?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.39641151968267757
+      "score": 0.40570997279164633
     },
     {
-      "title": "Spatially competing with or complementary to conventional public transport? Exploring the spatial distribution of customized bus services in Shenzhen, China",
+      "title": "Unpacking the density dividend of transit stations: Historical path dependence and multimodal interchange effects",
       "authors": [
-        "Rong Zheng",
-        "Donggen Wang"
+        "Qinran Zhang",
+        "Liton Kamruzzaman",
+        "Graham Currie"
       ],
-      "journal": "TR_A",
+      "journal": "JTG",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005501?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S096669232600390X?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.3752864563819729
-    },
-    {
-      "title": "Can AI help citizens understand urban planning rules? Evidence from a comparative study of chatbot and search-based support",
-      "authors": [
-        "Milad Malekzadeh"
-      ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012229?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.37691880051830734
-    },
-    {
-      "title": "Pathways to transportation decarbonization planning in U.S. metropolitan areas: Evidence from state- and regional-level climate action plans",
-      "authors": [
-        "Yufei Wang",
-        "Shengxiao (Alex) Li",
-        "Lauren Ames Fischer"
-      ],
-      "journal": "TR_A",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005549?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.37069775184366627
-    },
-    {
-      "title": "Toward Safe and Socialized Autonomous Driving in Lane Change Scenarios: Risk-Aware Maskable Reinforcement Learning With Pareto-Based Guidance",
-      "authors": [
-        "Zhiming Fang",
-        "Jie He",
-        "Pengcheng Qin",
-        "Haoze Chen",
-        "Shijiao Yuan",
-        "Changjian Zhang",
-        "Xintong Yan"
-      ],
-      "journal": "IEEE T-ITS",
-      "doi": "10.1109/tits.2026.3741086",
-      "url": "https://doi.org/10.1109/tits.2026.3741086",
-      "abstract": "",
-      "publishedAt": "2026-12-01T00:00:00.000Z",
-      "score": 0.35356918982920693
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.3719484297935643
     }
   ]
 }

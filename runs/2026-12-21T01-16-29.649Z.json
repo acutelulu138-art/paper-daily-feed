@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-21T01:16:29.649Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "How control transitions shape traffic throughput under partial automation: An analytical semi-Markov framework",
+      "authors": [
+        "Zihao Li",
+        "Fan Pu",
+        "Soyoung Ahn",
+        "Yang Zhou"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007114?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.40570997279164633
+    },
+    {
+      "title": "Unpacking the density dividend of transit stations: Historical path dependence and multimodal interchange effects",
+      "authors": [
+        "Qinran Zhang",
+        "Liton Kamruzzaman",
+        "Graham Currie"
+      ],
+      "journal": "JTG",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S096669232600390X?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.3719484297935643
+    }
+  ]
+}
