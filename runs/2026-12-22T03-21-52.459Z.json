@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-22T03:21:52.459Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "DML-Geo: an ensemble double machine learning framework for estimating spatially heterogeneous causal effects",
+      "authors": [
+        "Pengfei Chen",
+        "Mengjie Gong",
+        "Jingyu Wang",
+        "Yixian Cai",
+        "Yiliang Wan"
+      ],
+      "journal": "IJGIS",
+      "doi": "10.1080/13658816.2026.2680024",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2680024?af=R",
+      "abstract": "",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "score": 0.39564474095598956
+    },
+    {
+      "title": "Economic and demographic simulations in urban agglomerations using a human mobility-enhanced cellular automata (HME-CA) model",
+      "authors": [
+        "Wei Tu",
+        "Zhuoyuan Bao",
+        "Xiaojuan Liu",
+        "Yatao Zhang",
+        "Wei Gao",
+        "Mingxiao Li"
+      ],
+      "journal": "IJGIS",
+      "doi": "10.1080/13658816.2026.2669379",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2669379?af=R",
+      "abstract": "",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "score": 0.3903395287570117
+    },
+    {
+      "title": "Decoding spatiotemporal heterogeneity in street-level heat exposure using multi-source urban sensing and explainable machine learning",
+      "authors": [
+        "Bo Lan",
+        "Rui Qiao",
+        "Zheng Xian",
+        "Yi Sun"
+      ],
+      "journal": "CEUS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S019897152600181X?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.35229069993593565
+    },
+    {
+      "title": "Prosociality or egoism? A causal analysis framework of merging mode considering SVO: towards AV interaction strategy selection in mixed traffic",
+      "authors": [
+        "Nengchao Lyu",
+        "Da Xu"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007096?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.3517781026817294
+    }
+  ]
+}
