@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-23T02:18:40.759Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Beyond green mobility: A planning framework for socially sustainable urban transport in rapidly urbanising cities",
+      "authors": [
+        "Mohammad Naim Thaher"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012187?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.48643140241243027
+    },
+    {
+      "title": "Beyond the rain penalty: Compound weather effects on bus ridership in a Chinese prefecture-level city",
+      "authors": [
+        "Jian Zhao",
+        "Hiroe Ando",
+        "Toshiyuki Yamamoto"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005604?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.36557034484362144
+    },
+    {
+      "title": "SGTDM: A structured game-theoretic decision model for interactive lane-change decision-making in mixed traffic environments",
+      "authors": [
+        "Xinyue Liu",
+        "Fanlin Meng",
+        "Xiao-Jun Zeng"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007175?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.4645287099966302
+    },
+    {
+      "title": "The same answer. The persistence of speed in transport planning",
+      "authors": [
+        "Guenter Emberger",
+        "Michał Suchanek"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005598?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.4075441761055231
+    },
+    {
+      "title": "Crowd dynamics of passengers egressing from fully automated metro trains under different organization strategies: a full-scale experiment",
+      "authors": [
+        "Xingwen Xiong",
+        "Dongdong Shi",
+        "Jian Ma",
+        "Qiao Wang",
+        "Juan Chen",
+        "Shiyou Zhu",
+        "Majid Sarvi"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007138?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.39363403829988175
+    },
+    {
+      "title": "The economics of altitude: congestion, safety, and route choice in urban air mobility networks",
+      "authors": [
+        "Changmin Jiang"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005641?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.3924313310923082
+    },
+    {
+      "title": "City-specific land-use indicator priorities in SDG association networks across China",
+      "authors": [
+        "Minyi Gao",
+        "Xia Li",
+        "Yuxia Wang",
+        "Chenxin Pan",
+        "Xiaojuan Liu",
+        "Xue Liu"
+      ],
+      "journal": "Applied Geography",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0143622826003966?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.3785154413614303
+    }
+  ]
+}

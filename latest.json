@@ -1,68 +1,107 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T03:21:52.459Z",
+  "generatedAt": "2026-12-23T02:18:40.759Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "DML-Geo: an ensemble double machine learning framework for estimating spatially heterogeneous causal effects",
+      "title": "Beyond green mobility: A planning framework for socially sustainable urban transport in rapidly urbanising cities",
       "authors": [
-        "Pengfei Chen",
-        "Mengjie Gong",
-        "Jingyu Wang",
-        "Yixian Cai",
-        "Yiliang Wan"
+        "Mohammad Naim Thaher"
       ],
-      "journal": "IJGIS",
-      "doi": "10.1080/13658816.2026.2680024",
-      "url": "https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2680024?af=R",
-      "abstract": "",
-      "publishedAt": "2027-01-02T00:00:00.000Z",
-      "score": 0.39564474095598956
-    },
-    {
-      "title": "Economic and demographic simulations in urban agglomerations using a human mobility-enhanced cellular automata (HME-CA) model",
-      "authors": [
-        "Wei Tu",
-        "Zhuoyuan Bao",
-        "Xiaojuan Liu",
-        "Yatao Zhang",
-        "Wei Gao",
-        "Mingxiao Li"
-      ],
-      "journal": "IJGIS",
-      "doi": "10.1080/13658816.2026.2669379",
-      "url": "https://www.tandfonline.com/doi/full/10.1080/13658816.2026.2669379?af=R",
-      "abstract": "",
-      "publishedAt": "2027-01-02T00:00:00.000Z",
-      "score": 0.3903395287570117
-    },
-    {
-      "title": "Decoding spatiotemporal heterogeneity in street-level heat exposure using multi-source urban sensing and explainable machine learning",
-      "authors": [
-        "Bo Lan",
-        "Rui Qiao",
-        "Zheng Xian",
-        "Yi Sun"
-      ],
-      "journal": "CEUS",
+      "journal": "Cities",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S019897152600181X?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012187?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.35229069993593565
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.48643140241243027
     },
     {
-      "title": "Prosociality or egoism? A causal analysis framework of merging mode considering SVO: towards AV interaction strategy selection in mixed traffic",
+      "title": "Beyond the rain penalty: Compound weather effects on bus ridership in a Chinese prefecture-level city",
       "authors": [
-        "Nengchao Lyu",
-        "Da Xu"
+        "Jian Zhao",
+        "Hiroe Ando",
+        "Toshiyuki Yamamoto"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005604?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.36557034484362144
+    },
+    {
+      "title": "SGTDM: A structured game-theoretic decision model for interactive lane-change decision-making in mixed traffic environments",
+      "authors": [
+        "Xinyue Liu",
+        "Fanlin Meng",
+        "Xiao-Jun Zeng"
       ],
       "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007096?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007175?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.3517781026817294
+      "score": 0.4645287099966302
+    },
+    {
+      "title": "The same answer. The persistence of speed in transport planning",
+      "authors": [
+        "Guenter Emberger",
+        "Michał Suchanek"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005598?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.4075441761055231
+    },
+    {
+      "title": "Crowd dynamics of passengers egressing from fully automated metro trains under different organization strategies: a full-scale experiment",
+      "authors": [
+        "Xingwen Xiong",
+        "Dongdong Shi",
+        "Jian Ma",
+        "Qiao Wang",
+        "Juan Chen",
+        "Shiyou Zhu",
+        "Majid Sarvi"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007138?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.39363403829988175
+    },
+    {
+      "title": "The economics of altitude: congestion, safety, and route choice in urban air mobility networks",
+      "authors": [
+        "Changmin Jiang"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005641?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.3924313310923082
+    },
+    {
+      "title": "City-specific land-use indicator priorities in SDG association networks across China",
+      "authors": [
+        "Minyi Gao",
+        "Xia Li",
+        "Yuxia Wang",
+        "Chenxin Pan",
+        "Xiaojuan Liu",
+        "Xue Liu"
+      ],
+      "journal": "Applied Geography",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0143622826003966?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.3785154413614303
     }
   ]
 }
