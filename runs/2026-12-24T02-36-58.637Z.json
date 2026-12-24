@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-24T02:36:58.637Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Online and Offline Activities in 15-Minute City under Digital Delivery Services: Evidence from Mobile Phone Big Data",
+      "authors": [
+        "Yaxing Li",
+        "Chuangchang Liao",
+        "Michael Batty",
+        "Chen Zhong",
+        "Duncan Smith",
+        "Tieming Chen",
+        "Jingsong Wei",
+        "Yebin Chen",
+        "Xiaoming Li",
+        "Akhylbek Kurishbayev"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011066?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "score": 0.45395754014868084
+    },
+    {
+      "title": "Interaction matters: Understanding the effects of accessibility, congestion, and air pollution on housing prices in Suzhou, China",
+      "authors": [
+        "Xiaohan Yu",
+        "Tiantian Chen",
+        "Yunmi Park",
+        "Hongliang Ding",
+        "Hyungchul Chung"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011315?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3913317442221074
+    },
+    {
+      "title": "Intra-urban patterns of residential and employment relocation and their nonlinear relationships with the built environment",
+      "authors": [
+        "Xuexin Yan",
+        "Jinwen Li",
+        "Qiang Niu",
+        "Luliang Tang"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126011868?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3639230059567689
+    },
+    {
+      "title": "High-speed rail as extended urban mobility: unpacking the causal pathways to regional innovation",
+      "authors": [
+        "Nicholas Hurley",
+        "Liton Kamruzzaman",
+        "Graham Currie"
+      ],
+      "journal": "TBS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002528?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-04-01T00:00:00.000Z",
+      "score": 0.3545590829895087
+    },
+    {
+      "title": "Spatial concentrations of urban development and surface urban heat islands in the Yangtze River Delta: Lagged and nonlinear associations",
+      "authors": [
+        "Tianle Xu",
+        "Tianji Wu",
+        "Fengyun Sun",
+        "Yue Che"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011029?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "score": 0.35451981834152013
+    },
+    {
+      "title": "Who plans the algorithm? Human agency, algorithmic governance, and the future of urban planning education",
+      "authors": [
+        "Ali Soltani"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012448?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.36813492802232284
+    }
+  ]
+}
