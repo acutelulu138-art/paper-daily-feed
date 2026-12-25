@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-25T02:34:33.147Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Repurposing city streets: assessing congestion and VMT impacts with a system dynamics scenario analysis",
+      "authors": [
+        "Jeremy Chan",
+        "Mahavadi Dhanshyam",
+        "Kaitlyn Ng",
+        "Ram Pendyala",
+        "Prateek Bansal",
+        "Cynthia Chen"
+      ],
+      "journal": "TR_A",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0965856426005574?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.4855042015497354
+    },
+    {
+      "title": "Railway transfer penalties and micromobility use: Evidence from Tokyo",
+      "authors": [
+        "Junya Kumagai",
+        "Hiroaki Sawada",
+        "Sunbin Yoo",
+        "Shunsuke Managi"
+      ],
+      "journal": "JTG",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0966692326003935?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.3693917380119629
+    },
+    {
+      "title": "From Single-Tree to Street-View: Pseudolabel Refinement Based on Decoupled Dual-Teacher for Urban Street Tree Species Recognition",
+      "authors": [
+        "Zixuan Bai",
+        "Shaoying Li",
+        "Fangyuan Yu",
+        "Shuyuan Xu",
+        "Chengbin Deng",
+        "Qisheng Zeng",
+        "Chengzhi Zhang"
+      ],
+      "journal": "IEEE TGRS",
+      "doi": null,
+      "url": "http://ieeexplore.ieee.org/document/11845958",
+      "abstract": "Fine-grained tree species recognition in street-view images (SVIs) is essential for scalable urban ecological monitoring. Although labeled single-tree images are relatively accessible, detectors trained on such annotations often generalize poorly to unconstrained SVIs due to severe domain shifts in scale, occlusion, viewpoint, and background clutter. Recently, leveraging advanced vision foundation models (VFMs) for pseudolabel generation in the unlabeled target domain has emerged as a promising direction for cross-domain adaptation. However, directly deploying these VFMs for online inference introduces additional computational overhead and high latency. Moreover, a single off-the-shelf VFM often struggles to simultaneously deliver dense localization and high-precision, fine-grained classification in complex visual environments. To address these practical challenges, we propose a pseudolabel refinement framework designed to transfer the complementary generalization capabilities of VFMs into an edge-deployable detector. Our method first introduces a dual-teacher pipeline that decouples localization and classification, leveraging GroundingDINO and DINOv3 to generate initial target-domain pseudolabels. To eliminate systematic biases between visually similar species, we then introduce a structured two-stage refinement pipeline: an image-level quality gate is applied to filter out unreliable, noisy samples, followed by a student self-diagnosis module that monitors the empirical confusion matrix to optimize decision thresholds for highly confusable categories. Moreover, we implement a confusion-aware label smoothing loss to regularize and smooth the interclass decision boundaries. Empirical evaluations on 19 street tree species in Shenzhen demonstrate that our framework achieves an mAP50 of 0.490 using YOLO11n, outperforming the baseline by 31.2 percentage points. Additional experiments in Nanjing further demonstrate the cross-city applicability of the proposed framework.",
+      "publishedAt": "2026-12-15T13:17:59.000Z",
+      "score": 0.35463327029069297
+    },
+    {
+      "title": "Rethinking tourism crowding: Social media insights for urban planning and management",
+      "authors": [
+        "Daniela Buzova",
+        "Maria D. Alvarez",
+        "Silvia Sanz-Blas"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012679?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.3820226486171339
+    },
+    {
+      "title": "Place still matters: Decomposing dynamic transit accessibility with longitudinal smartphone GPS data in Los Angeles",
+      "authors": [
+        "Yuquan Zhou"
+      ],
+      "journal": "JTG",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0966692326003819?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.3812847685918478
+    }
+  ]
+}
