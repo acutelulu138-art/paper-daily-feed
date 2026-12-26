@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-26T02:21:42.241Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Diverging carbon-pollution spatial associations and compound environmental pressure patterns in old and new urban areas of the Beijing-Tianjin-Hebei region",
+      "authors": [
+        "Xiaoyang Li",
+        "Shibo Fu",
+        "Lin Zhang",
+        "Yinghan Zhao",
+        "Zhaohua Lu"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S221067072601125X?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "score": 0.40359045358261075
+    },
+    {
+      "title": "Real-time trajectory optimization of train platoons in urban rail networks",
+      "authors": [
+        "Runhan Yu",
+        "Jiateng Yin",
+        "Wei Zheng",
+        "Nikola Bešinović"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007229?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.35431948409343533
+    },
+    {
+      "title": "Release-Aware Machine Learning for Urban AQI Prediction and Conditional Event-Period Assessment: Evidence from the 2023 Hangzhou Asian Games",
+      "authors": [
+        "George Darko",
+        "Hui Wang",
+        "Vincent Awuku",
+        "Williams Kyei",
+        "Augustine O.K.N. Mensah"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011315?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "score": 0.35412742995809154
+    }
+  ]
+}
