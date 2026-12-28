@@ -1,54 +1,81 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T02:21:42.241Z",
+  "generatedAt": "2026-12-28T02:10:44.140Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Diverging carbon-pollution spatial associations and compound environmental pressure patterns in old and new urban areas of the Beijing-Tianjin-Hebei region",
+      "title": "Cross-layer risk–uncertainty-aware speed planning and event-triggered cooperative control for CAV platoons in signalized mixed traffic",
       "authors": [
-        "Xiaoyang Li",
-        "Shibo Fu",
-        "Lin Zhang",
-        "Yinghan Zhao",
-        "Zhaohua Lu"
-      ],
-      "journal": "SCS",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S221067072601125X?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "score": 0.40359045358261075
-    },
-    {
-      "title": "Real-time trajectory optimization of train platoons in urban rail networks",
-      "authors": [
-        "Runhan Yu",
-        "Jiateng Yin",
-        "Wei Zheng",
-        "Nikola Bešinović"
+        "Haocong Wang",
+        "Yueyang Wang",
+        "Wenbo Wei",
+        "Jing Yang",
+        "Xiaomin Wang",
+        "Lei Jiang"
       ],
       "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007229?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007254?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.35431948409343533
+      "score": 0.40186418479967406
     },
     {
-      "title": "Release-Aware Machine Learning for Urban AQI Prediction and Conditional Event-Period Assessment: Evidence from the 2023 Hangzhou Asian Games",
+      "title": "Spatial Heterogeneity and Influencing Mechanisms of Urban Vitality and Carbon Emissions: An Explainable Machine Learning Approach",
       "authors": [
-        "George Darko",
-        "Hui Wang",
-        "Vincent Awuku",
-        "Williams Kyei",
-        "Augustine O.K.N. Mensah"
+        "Shukai Zhang",
+        "Wanghui Xue",
+        "Chengzhi Yu",
+        "Shuang Liang"
       ],
       "journal": "SCS",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011315?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011170?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "score": 0.3574775194313035
+    },
+    {
+      "title": "Behavior-calibrated, time-dependent pedestrian routing reveals district-dependent opportunities to reduce modeled heat exposure",
+      "authors": [
+        "Xun Zhang",
+        "Kexin Song",
+        "Hongwei Zhang",
+        "Xidong Wang",
+        "Wenlong Yu"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011327?dgcid=rss_sd_all",
       "abstract": "",
       "publishedAt": "2026-12-25T00:00:00.000Z",
-      "score": 0.35412742995809154
+      "score": 0.3959626189345043
+    },
+    {
+      "title": "A fast-response framework for real-time reconstruction of high-resolution urban traffic-related PM 2.5 concentration fields: Supporting dynamic air-quality management",
+      "authors": [
+        "Yanxin Yu",
+        "Zhengjiang Lin"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011352?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2026-12-26T00:00:00.000Z",
+      "score": 0.3908434430857395
+    },
+    {
+      "title": "Route recommendation design in congested transportation networks",
+      "authors": [
+        "Junfeng He",
+        "Zhandong Xu"
+      ],
+      "journal": "TR_C",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007266?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.37804048488569864
     }
   ]
 }
