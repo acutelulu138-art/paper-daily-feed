@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-29T04:16:05.550Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "Know-why urban planning: A critical review of paradigm evolution and emerging roles of knowledge graphs and large language models",
+      "authors": [
+        "Linling Duan",
+        "Xianfei Yin",
+        "Ke Zhao"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012552?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.4346369072757185
+    },
+    {
+      "title": "Reframing public participation in planning and urban regeneration through social media: Insights from a systematic review",
+      "authors": [
+        "Houwei Fu",
+        "Chen Zhong",
+        "Susan Moore"
+      ],
+      "journal": "Cities",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012539?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.37254111009260477
+    }
+  ]
+}

@@ -1,81 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T02:10:44.140Z",
+  "generatedAt": "2026-12-29T04:16:05.550Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Cross-layer risk–uncertainty-aware speed planning and event-triggered cooperative control for CAV platoons in signalized mixed traffic",
+      "title": "Know-why urban planning: A critical review of paradigm evolution and emerging roles of knowledge graphs and large language models",
       "authors": [
-        "Haocong Wang",
-        "Yueyang Wang",
-        "Wenbo Wei",
-        "Jing Yang",
-        "Xiaomin Wang",
-        "Lei Jiang"
+        "Linling Duan",
+        "Xianfei Yin",
+        "Ke Zhao"
       ],
-      "journal": "TR_C",
+      "journal": "Cities",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007254?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012552?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.40186418479967406
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.4346369072757185
     },
     {
-      "title": "Spatial Heterogeneity and Influencing Mechanisms of Urban Vitality and Carbon Emissions: An Explainable Machine Learning Approach",
+      "title": "Reframing public participation in planning and urban regeneration through social media: Insights from a systematic review",
       "authors": [
-        "Shukai Zhang",
-        "Wanghui Xue",
-        "Chengzhi Yu",
-        "Shuang Liang"
+        "Houwei Fu",
+        "Chen Zhong",
+        "Susan Moore"
       ],
-      "journal": "SCS",
+      "journal": "Cities",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011170?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012539?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "score": 0.3574775194313035
-    },
-    {
-      "title": "Behavior-calibrated, time-dependent pedestrian routing reveals district-dependent opportunities to reduce modeled heat exposure",
-      "authors": [
-        "Xun Zhang",
-        "Kexin Song",
-        "Hongwei Zhang",
-        "Xidong Wang",
-        "Wenlong Yu"
-      ],
-      "journal": "SCS",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011327?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
-      "score": 0.3959626189345043
-    },
-    {
-      "title": "A fast-response framework for real-time reconstruction of high-resolution urban traffic-related PM 2.5 concentration fields: Supporting dynamic air-quality management",
-      "authors": [
-        "Yanxin Yu",
-        "Zhengjiang Lin"
-      ],
-      "journal": "SCS",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011352?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-26T00:00:00.000Z",
-      "score": 0.3908434430857395
-    },
-    {
-      "title": "Route recommendation design in congested transportation networks",
-      "authors": [
-        "Junfeng He",
-        "Zhandong Xu"
-      ],
-      "journal": "TR_C",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007266?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.37804048488569864
+      "publishedAt": "2027-02-01T00:00:00.000Z",
+      "score": 0.37254111009260477
     }
   ]
 }
