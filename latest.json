@@ -1,35 +1,51 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T04:16:05.550Z",
+  "generatedAt": "2026-12-30T02:42:20.806Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Know-why urban planning: A critical review of paradigm evolution and emerging roles of knowledge graphs and large language models",
+      "title": "Stochastic capacity of mixed connected and automated traffic with lower-bounded headways",
       "authors": [
-        "Linling Duan",
-        "Xianfei Yin",
-        "Ke Zhao"
+        "Zhihong Yao",
+        "Yunxia Wu",
+        "Yangsheng Jiang",
+        "Bin Ran"
       ],
-      "journal": "Cities",
+      "journal": "TR_C",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012552?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007291?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.4346369072757185
+      "publishedAt": "2027-03-01T00:00:00.000Z",
+      "score": 0.3812492060447549
     },
     {
-      "title": "Reframing public participation in planning and urban regeneration through social media: Insights from a systematic review",
+      "title": "Thematic and Spatial Patterns in Urban Heat Adaptation Research: Evidence from Two Decades of Funded Research in China",
       "authors": [
-        "Houwei Fu",
-        "Chen Zhong",
-        "Susan Moore"
+        "Wen Zhong",
+        "Lei Wang"
       ],
-      "journal": "Cities",
+      "journal": "SCS",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012539?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011443?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.37254111009260477
+      "publishedAt": "2026-12-28T00:00:00.000Z",
+      "score": 0.36221700388696493
+    },
+    {
+      "title": "A global urban typology supporting coordinated climate action",
+      "authors": [
+        "Simon Montfort",
+        "Florian Nachtigall",
+        "Tim Repke",
+        "Claudia R. Binder",
+        "Felix Creutzig"
+      ],
+      "journal": "Nature Climate Change",
+      "doi": null,
+      "url": "https://www.nature.com/articles/s41558-026-02798-4",
+      "abstract": "",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "score": 0.3550190989523023
     }
   ]
 }
