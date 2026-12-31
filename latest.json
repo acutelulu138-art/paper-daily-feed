@@ -1,51 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T02:42:20.806Z",
-  "status": "delivered",
-  "papers": [
-    {
-      "title": "Stochastic capacity of mixed connected and automated traffic with lower-bounded headways",
-      "authors": [
-        "Zhihong Yao",
-        "Yunxia Wu",
-        "Yangsheng Jiang",
-        "Bin Ran"
-      ],
-      "journal": "TR_C",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0968090X26007291?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.3812492060447549
-    },
-    {
-      "title": "Thematic and Spatial Patterns in Urban Heat Adaptation Research: Evidence from Two Decades of Funded Research in China",
-      "authors": [
-        "Wen Zhong",
-        "Lei Wang"
-      ],
-      "journal": "SCS",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011443?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2026-12-28T00:00:00.000Z",
-      "score": 0.36221700388696493
-    },
-    {
-      "title": "A global urban typology supporting coordinated climate action",
-      "authors": [
-        "Simon Montfort",
-        "Florian Nachtigall",
-        "Tim Repke",
-        "Claudia R. Binder",
-        "Felix Creutzig"
-      ],
-      "journal": "Nature Climate Change",
-      "doi": null,
-      "url": "https://www.nature.com/articles/s41558-026-02798-4",
-      "abstract": "",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "score": 0.3550190989523023
-    }
-  ]
+  "generatedAt": "2026-12-31T02:39:52.864Z",
+  "status": "no_recommendations",
+  "papers": []
 }
