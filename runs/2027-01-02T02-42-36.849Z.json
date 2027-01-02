@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T02:42:36.849Z",
+  "status": "delivered",
+  "papers": [
+    {
+      "title": "How are different dimensions of urbanization associated with surface urban heat island intensity? Evidence from major Chinese cities",
+      "authors": [
+        "Yu Bai",
+        "Liyin Shen",
+        "Zeyu Cao",
+        "Yiheng Wang",
+        "Haijun Bao",
+        "Xiangrui Xu",
+        "Yang Guo",
+        "Rui Liu"
+      ],
+      "journal": "SCS",
+      "doi": null,
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011601?dgcid=rss_sd_all",
+      "abstract": "",
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.3572081233556712
+    }
+  ]
+}

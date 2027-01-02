@@ -1,81 +1,26 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T02:44:42.070Z",
+  "generatedAt": "2027-01-02T02:42:36.849Z",
   "status": "delivered",
   "papers": [
     {
-      "title": "Multi-Agent Reinforcement Learning for Collaborative Decision-Making in Smart Cities: A Comprehensive Review",
+      "title": "How are different dimensions of urbanization associated with surface urban heat island intensity? Evidence from major Chinese cities",
       "authors": [
-        "Xiaoping Fu",
-        "Yueming Hu",
-        "Lu Wang",
-        "Chunpeng Ke",
-        "Fuming Xie"
+        "Yu Bai",
+        "Liyin Shen",
+        "Zeyu Cao",
+        "Yiheng Wang",
+        "Haijun Bao",
+        "Xiangrui Xu",
+        "Yang Guo",
+        "Rui Liu"
       ],
       "journal": "SCS",
       "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011534?dgcid=rss_sd_all",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2210670726011601?dgcid=rss_sd_all",
       "abstract": "",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "score": 0.4437117648145407
-    },
-    {
-      "title": "Monetary Housing Subsidies and Residential Mobility: A Spatial Equilibrium Analysis of Urban China",
-      "authors": [
-        "Yibin Li",
-        "Yiqian Wang"
-      ],
-      "journal": "Habitat International",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0197397526003693?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-02-01T00:00:00.000Z",
-      "score": 0.3697519524200336
-    },
-    {
-      "title": "Revealing urban vitality in China's resource-based cities: Spatiotemporal dynamics and growth trajectories",
-      "authors": [
-        "Jinghu Pan",
-        "Xianglin Gong",
-        "Mingyi Li"
-      ],
-      "journal": "Cities",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S0264275126012564?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-03-01T00:00:00.000Z",
-      "score": 0.36164742727773713
-    },
-    {
-      "title": "Building Extraction From Remote Sensing Imagery Under Hazy and Low-Light Conditions: Benchmark and Baseline",
-      "authors": [
-        "Feifei Sang",
-        "Wei Lu",
-        "Hongruixuan Chen",
-        "Ye Wang",
-        "Sibao Chen"
-      ],
-      "journal": "IEEE TGRS",
-      "doi": null,
-      "url": "http://ieeexplore.ieee.org/document/11845954",
-      "abstract": "Building extraction from optical remote sensing (RS) imagery suffers from performance degradation under real-world hazy and low-light conditions. Although synthetic aperture radar (SAR) provides complementary all-weather observations, many existing methods and benchmarks are developed for widely available optical RGB imagery and primarily focus on clear-weather conditions. To address this gap, we introduce HaLoBuilding, the first optical benchmark specifically designed for building extraction under hazy and low-light conditions. The same-scene multitemporal pairing strategy, followed by manual inspection and refinement, improves pixel-level annotation alignment under severe degradation. Building upon this benchmark, we propose HaLoBuild-Net, an end-to-end framework for building extraction in adverse RS scenarios. At its core, the spatial–frequency focus module (SFFM) combines large-receptive-field spatial attention for contour refinement with frequency-aware channel reweighting guided by relatively stable low-frequency statistics. In addition, a global multiscale guidance module (GMGM) provides global semantic constraints to anchor building topologies, while a mutual-guided fusion module (MGFM) implements bidirectional semantic–spatial calibration to suppress shallow noise and sharpen weather-induced blurred boundaries. Extensive experiments show that HaLoBuild-Net achieves higher intersection over union (IoU) and $F1$ scores than the evaluated state-of-the-art methods and restoration–segmentation cascades on HaLoBuilding, while remaining competitive on the WHU, INRIA, and LoveDA datasets. The source code and datasets are publicly available at: https://github.com/AeroVILab-AHU/HaLoBuilding",
-      "publishedAt": "2026-12-15T13:18:00.000Z",
-      "score": 0.3542484594596402
-    },
-    {
-      "title": "Distributed conflict resolution for low-altitude traffic: a lightweight coordination approach",
-      "authors": [
-        "Yao Wu",
-        "Huimin Tang",
-        "Yueyang Li",
-        "Jida Chen"
-      ],
-      "journal": "TBS",
-      "doi": null,
-      "url": "https://www.sciencedirect.com/science/article/pii/S2214367X26002565?dgcid=rss_sd_all",
-      "abstract": "",
-      "publishedAt": "2027-04-01T00:00:00.000Z",
-      "score": 0.4029842307250159
+      "publishedAt": "2027-01-01T00:00:00.000Z",
+      "score": 0.3572081233556712
     }
   ]
 }
